@@ -1,0 +1,18 @@
+Software Engineer
+
+Eligibility:
+- Computer Science or Information Technology
+
+Minimum CGPA: 8.0 CGPA
+
+Required Skills:
+- Python
+- SQL
+- Machine Learning
+- Git
+- Excel
+
+Preferred Skills:
+- Communication
+- Teamwork
+- Problem Solving

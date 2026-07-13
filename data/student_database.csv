@@ -1,0 +1,1001 @@
+student_id,name,branch,cgpa,skills,projects,internships
+1,Zayan Dhillon,Mechanical,7.91,"AutoCAD, Manufacturing, MATLAB, SolidWorks",3,0
+2,Aashi Edwin,Electronics,6.09,"STM32, C++, Arduino, MATLAB",6,1
+3,Warda Acharya,Electrical,6.94,"MATLAB, Python, PLC, Power Systems",1,3
+4,Anthony Sachdeva,Electronics,9.18,"Arduino, STM32, PCB Design, C++",1,3
+5,Ayushman Raman,Electrical,7.44,"Python, PLC, MATLAB, Embedded C",2,0
+6,Gaurang Viswanathan,Computer Science,9.18,"HTML, Git, JavaScript, CSS",5,3
+7,Bahadurjit Jhaveri,Mechanical,7.93,"Manufacturing, SolidWorks, AutoCAD, MATLAB",6,1
+8,Faris Thakkar,Information Technology,6.93,"Linux, SQL, JavaScript, Excel",0,1
+9,Oliver Dewan,Computer Science,6.23,"HTML, JavaScript, Git, CSS",6,0
+10,Anusha Ramanathan,Mechanical,5.59,"MATLAB, SolidWorks, Manufacturing, AutoCAD",5,1
+11,Omisha Hegde,Electronics,8.26,"PCB Design, Arduino, STM32, MATLAB",3,1
+12,Laksh Aurora,Civil,9.24,"Revit, STAAD Pro, Construction Management, AutoCAD",1,3
+13,Teerth Atwal,Information Technology,9.03,"Java, SQL, Linux, Git",4,2
+14,Ekaja Bumb,Mechanical,9.12,"Manufacturing, SolidWorks, MATLAB, AutoCAD",6,0
+15,Leela Rajan,Civil,9.07,"Construction Management, Revit, Surveying, STAAD Pro",1,3
+16,Vaishnavi Tripathi,Information Technology,6.69,"Java, Git, SQL, Excel",5,0
+17,Gaurang Suri,Civil,8.87,"Surveying, STAAD Pro, AutoCAD, Revit",3,0
+18,Ekavir Prasad,Computer Science,5.93,"HTML, Python, JavaScript, Java",0,2
+19,Eta Korpal,Computer Science,6.04,"JavaScript, Git, Machine Learning, CSS",0,1
+20,Gagan Naik,Computer Science,5.92,"CSS, Git, Java, HTML",1,2
+21,Meera Muni,Civil,8.54,"AutoCAD, Revit, STAAD Pro, Construction Management",3,1
+22,Jeremiah Dugal,Mechanical,5.81,"MATLAB, SolidWorks, AutoCAD, Manufacturing",0,3
+23,Eshana Parmar,Information Technology,6.43,"Python, Git, SQL, Java",6,0
+24,Avni Sidhu,Civil,7.57,"Surveying, AutoCAD, Revit, Construction Management",3,0
+25,Yash Majumdar,Computer Science,9.26,"JavaScript, Machine Learning, Java, CSS",5,3
+26,Ladli Dasgupta,Mechanical,8.07,"SolidWorks, AutoCAD, Manufacturing, MATLAB",2,2
+27,Samaksh Deol,Electrical,8.85,"PLC, Python, MATLAB, Embedded C",2,3
+28,Arin Dutt,Information Technology,5.93,"Git, SQL, Excel, JavaScript",4,2
+29,Ayush Choudhary,Computer Science,5.5,"Machine Learning, CSS, Python, JavaScript",5,2
+30,Teerth Atwal,Mechanical,7.99,"SolidWorks, AutoCAD, Manufacturing, MATLAB",3,1
+31,Jalsa Morar,Electronics,7.9,"C++, VLSI, MATLAB, PCB Design",2,1
+32,Widisha Ramakrishnan,Information Technology,6.57,"Excel, Python, Git, JavaScript",0,0
+33,Ekapad Soman,Electronics,9.64,"PCB Design, VLSI, Arduino, STM32",6,3
+34,Charan Chaudhari,Computer Science,7.29,"JavaScript, Python, Java, Machine Learning",2,2
+35,Wakeeta Shenoy,Information Technology,9.18,"SQL, JavaScript, Linux, Git",4,3
+36,Nathan Palla,Information Technology,6.94,"Excel, Java, Linux, Git",3,0
+37,Advika Bobal,Mechanical,8.35,"Manufacturing, SolidWorks, AutoCAD, MATLAB",1,1
+38,Patrick Goyal,Civil,6.22,"AutoCAD, Surveying, STAAD Pro, Construction Management",5,3
+39,Anirudh Bhatt,Mechanical,6.5,"SolidWorks, AutoCAD, Manufacturing, MATLAB",5,0
+40,Radha Sami,Computer Science,6.36,"CSS, SQL, Python, Git",6,0
+41,Waida Manne,Information Technology,9.26,"JavaScript, Git, Linux, Java",3,0
+42,Reyansh Dewan,Computer Science,7.44,"Git, Java, SQL, HTML",1,1
+43,Udarsh Jhaveri,Civil,5.75,"Surveying, AutoCAD, STAAD Pro, Construction Management",3,0
+44,Lakshmi Swaminathan,Information Technology,8.58,"Python, Java, SQL, Linux",0,3
+45,Nirja Jha,Information Technology,6.56,"Java, Linux, Excel, SQL",5,2
+46,Neha Nagar,Information Technology,6.48,"Java, Git, JavaScript, Linux",6,3
+47,Indali Mahal,Electronics,7.02,"Arduino, PCB Design, VLSI, C",2,1
+48,Shaurya Master,Mechanical,8.46,"MATLAB, SolidWorks, AutoCAD, Manufacturing",5,1
+49,Orinder Barad,Information Technology,6.06,"JavaScript, Excel, Java, Git",1,1
+50,Teerth Kakar,Electrical,9.91,"Power Systems, MATLAB, Embedded C, Python",1,0
+51,Dayita Narasimhan,Computer Science,9.74,"JavaScript, HTML, Machine Learning, Java",5,0
+52,Yatin Prabhu,Computer Science,8.6,"Python, JavaScript, Machine Learning, SQL",2,2
+53,Vedhika Wadhwa,Mechanical,7.84,"AutoCAD, Manufacturing, MATLAB, SolidWorks",4,0
+54,Rehaan Wable,Electronics,9.34,"STM32, PCB Design, Arduino, C",5,1
+55,Onveer Rout,Mechanical,5.54,"MATLAB, Manufacturing, AutoCAD, SolidWorks",2,2
+56,Ekalinga Acharya,Electronics,8.94,"VLSI, Arduino, PCB Design, MATLAB",5,2
+57,Nidra Saran,Civil,7.05,"STAAD Pro, AutoCAD, Surveying, Construction Management",0,3
+58,Veda Sani,Electrical,6.27,"PLC, MATLAB, Python, Power Systems",6,1
+59,Jairaj Batra,Information Technology,9.24,"Linux, Git, Java, JavaScript",3,1
+60,Lekha Hayer,Computer Science,6.49,"JavaScript, Java, SQL, Machine Learning",5,2
+61,Samuel Sule,Electrical,6.32,"PLC, Power Systems, Embedded C, Python",3,2
+62,Zayyan Baria,Electronics,6.31,"VLSI, C++, STM32, MATLAB",6,1
+63,Frado Sandhu,Mechanical,7.02,"MATLAB, AutoCAD, Manufacturing, SolidWorks",6,0
+64,Tanveer Kant,Mechanical,6.92,"AutoCAD, SolidWorks, MATLAB, Manufacturing",3,2
+65,Fiyaz Dada,Civil,9.11,"STAAD Pro, Revit, Construction Management, AutoCAD",3,0
+66,Dominic Mohan,Electronics,8.64,"C, C++, MATLAB, VLSI",1,3
+67,Pratyush Salvi,Electrical,6.25,"MATLAB, PLC, Power Systems, Python",2,2
+68,Qadim Kala,Electrical,7.38,"Python, Embedded C, PLC, Power Systems",0,2
+69,Lavanya Dugar,Computer Science,8.55,"SQL, Java, Machine Learning, JavaScript",5,2
+70,Jason Bath,Electrical,9.75,"Embedded C, Power Systems, PLC, MATLAB",2,0
+71,Daksh Subramanian,Information Technology,6.18,"Linux, Java, SQL, Python",5,1
+72,Watika Mammen,Electrical,6.21,"Python, MATLAB, Embedded C, PLC",0,2
+73,Arunima Shetty,Electrical,6.48,"MATLAB, Embedded C, PLC, Power Systems",1,3
+74,Nathaniel Ravi,Mechanical,8.53,"AutoCAD, Manufacturing, SolidWorks, MATLAB",4,3
+75,Tamanna Bhakta,Civil,6.58,"AutoCAD, STAAD Pro, Surveying, Construction Management",4,2
+76,Warda Patla,Electrical,9.97,"Python, Embedded C, MATLAB, Power Systems",1,2
+77,Kavya Kapadia,Information Technology,6.78,"JavaScript, Java, Linux, Excel",0,2
+78,Tanish Handa,Mechanical,8.05,"Manufacturing, MATLAB, AutoCAD, SolidWorks",3,0
+79,Chakradev Chad,Electrical,6.83,"Embedded C, PLC, Power Systems, MATLAB",6,3
+80,Yatin Kakar,Civil,5.84,"Construction Management, AutoCAD, STAAD Pro, Surveying",3,1
+81,Kashish Sahota,Electronics,8.55,"Arduino, VLSI, MATLAB, C++",1,0
+82,Abhimanyu Dave,Electronics,5.6,"C, PCB Design, MATLAB, STM32",6,3
+83,Balhaar Kibe,Civil,7.78,"STAAD Pro, Surveying, Construction Management, AutoCAD",5,2
+84,Rachana Sagar,Information Technology,7.38,"Linux, Java, Python, Excel",5,1
+85,Pranit Bahl,Electrical,7.05,"Power Systems, PLC, MATLAB, Python",0,0
+86,Alka Ganesh,Civil,7.68,"Revit, AutoCAD, Surveying, Construction Management",0,3
+87,Ekansh Cherian,Civil,6.98,"Construction Management, Revit, STAAD Pro, AutoCAD",2,0
+88,Lavanya Thaman,Electrical,9.0,"Embedded C, PLC, MATLAB, Power Systems",2,2
+89,Simon Hayer,Electrical,7.58,"MATLAB, Python, Power Systems, Embedded C",2,2
+90,Balvan Nazareth,Electrical,7.1,"PLC, Python, MATLAB, Embedded C",2,1
+91,Ekani Balay,Electronics,6.66,"PCB Design, MATLAB, Arduino, STM32",5,0
+92,Dhriti Raman,Civil,6.25,"STAAD Pro, Construction Management, Revit, Surveying",0,0
+93,Hamsini Padmanabhan,Electronics,8.88,"STM32, PCB Design, MATLAB, VLSI",1,3
+94,Pratyush Chakrabarti,Mechanical,8.24,"SolidWorks, MATLAB, Manufacturing, AutoCAD",5,2
+95,Sara Magar,Civil,6.97,"Revit, Construction Management, STAAD Pro, AutoCAD",6,0
+96,Lipika Solanki,Information Technology,9.59,"JavaScript, Linux, Excel, SQL",1,3
+97,Anmol Jhaveri,Electrical,7.18,"Power Systems, Embedded C, PLC, Python",4,2
+98,Krishna Zachariah,Electronics,6.32,"MATLAB, C, Arduino, STM32",2,1
+99,Jason Babu,Information Technology,6.94,"Java, Linux, SQL, Git",1,0
+100,Ryan Manda,Civil,7.76,"AutoCAD, Construction Management, STAAD Pro, Surveying",5,3
+101,Amrita Krish,Mechanical,7.67,"AutoCAD, Manufacturing, MATLAB, SolidWorks",0,1
+102,Jatin Dutta,Computer Science,5.97,"SQL, CSS, Machine Learning, Git",4,2
+103,Nathan Sethi,Electrical,9.17,"Embedded C, PLC, MATLAB, Power Systems",2,2
+104,Aarav Barman,Mechanical,6.65,"Manufacturing, SolidWorks, AutoCAD, MATLAB",3,3
+105,Charan Suri,Information Technology,9.53,"SQL, Linux, Git, JavaScript",1,0
+106,Quincy Mallick,Mechanical,8.0,"SolidWorks, AutoCAD, MATLAB, Manufacturing",2,2
+107,Pallavi Shanker,Electrical,6.52,"MATLAB, Python, PLC, Embedded C",2,3
+108,Tarak Shroff,Mechanical,6.78,"Manufacturing, SolidWorks, AutoCAD, MATLAB",0,3
+109,Charvi Char,Mechanical,9.32,"Manufacturing, SolidWorks, AutoCAD, MATLAB",6,0
+110,Niharika Raja,Information Technology,8.82,"JavaScript, Python, Linux, SQL",5,1
+111,Hiral Chada,Mechanical,7.2,"AutoCAD, Manufacturing, SolidWorks, MATLAB",2,3
+112,Yutika Bail,Electrical,8.6,"MATLAB, Power Systems, PLC, Embedded C",3,1
+113,Girish Panchal,Civil,9.12,"Construction Management, Revit, Surveying, AutoCAD",6,3
+114,Patrick Bali,Computer Science,9.93,"Git, Java, Python, CSS",6,3
+115,Mitesh Sura,Electrical,5.77,"MATLAB, Python, Power Systems, PLC",0,0
+116,Arjun Rana,Electronics,8.47,"C, MATLAB, STM32, PCB Design",2,3
+117,Oni Mani,Electronics,6.9,"MATLAB, VLSI, Arduino, C",0,3
+118,Ikbal Keer,Information Technology,9.27,"Git, Linux, Excel, SQL",0,1
+119,Hemang Butala,Mechanical,5.64,"SolidWorks, AutoCAD, MATLAB, Manufacturing",1,3
+120,Nidhi Luthra,Information Technology,6.67,"Excel, Git, SQL, Linux",1,3
+121,Aashi Bobal,Computer Science,9.86,"Machine Learning, HTML, CSS, Python",4,2
+122,George Walia,Civil,9.42,"Construction Management, Revit, STAAD Pro, AutoCAD",3,1
+123,Tanveer Krish,Electronics,7.91,"Arduino, VLSI, STM32, C",3,0
+124,Praneel Bora,Civil,8.42,"Surveying, STAAD Pro, Construction Management, Revit",3,0
+125,Wahab Dua,Electrical,9.31,"Power Systems, PLC, Python, MATLAB",0,0
+126,Dayita Jani,Civil,5.94,"Surveying, AutoCAD, Revit, STAAD Pro",0,1
+127,Veda Krish,Electronics,5.69,"C++, VLSI, MATLAB, C",4,2
+128,Gopal Sastry,Information Technology,9.6,"Excel, Python, JavaScript, SQL",6,0
+129,Kamala Chander,Electronics,8.02,"Arduino, C++, VLSI, STM32",4,3
+130,Yatin Vig,Electronics,9.38,"MATLAB, C, C++, VLSI",5,1
+131,Lajita Prasad,Information Technology,8.54,"Java, SQL, Linux, Excel",2,3
+132,Viraj Nigam,Electrical,7.41,"PLC, MATLAB, Embedded C, Python",3,3
+133,Tanish Tank,Computer Science,7.87,"JavaScript, Machine Learning, SQL, Git",2,3
+134,Peter Oza,Information Technology,6.23,"Java, Git, Linux, JavaScript",6,3
+135,Azad Batra,Computer Science,8.31,"JavaScript, SQL, Machine Learning, CSS",6,1
+136,Balhaar Dani,Information Technology,9.58,"JavaScript, Linux, Python, Excel",5,0
+137,Mitesh Karan,Computer Science,7.13,"Machine Learning, SQL, Git, HTML",1,2
+138,Sai Borde,Civil,6.01,"Surveying, Revit, STAAD Pro, Construction Management",4,2
+139,Lucky Natt,Mechanical,9.44,"SolidWorks, AutoCAD, Manufacturing, MATLAB",5,1
+140,Ekantika Gour,Electrical,9.48,"Embedded C, PLC, MATLAB, Python",5,2
+141,Falguni Contractor,Mechanical,5.65,"AutoCAD, SolidWorks, Manufacturing, MATLAB",0,3
+142,Arunima Johal,Information Technology,8.18,"JavaScript, SQL, Java, Git",4,3
+143,Azaan Halder,Electrical,9.12,"Python, PLC, Power Systems, MATLAB",5,2
+144,Baghyawati Rattan,Computer Science,9.34,"JavaScript, HTML, Python, CSS",2,0
+145,Kai Shanker,Electronics,8.53,"PCB Design, C, STM32, C++",6,0
+146,Udarsh Sarna,Electronics,9.35,"VLSI, C++, Arduino, MATLAB",0,1
+147,Bimala Bhatti,Mechanical,6.1,"Manufacturing, SolidWorks, MATLAB, AutoCAD",3,2
+148,Hemangini Mody,Mechanical,7.84,"AutoCAD, Manufacturing, SolidWorks, MATLAB",2,1
+149,Indira Sen,Mechanical,5.96,"AutoCAD, MATLAB, SolidWorks, Manufacturing",4,1
+150,Inaya Virk,Mechanical,9.75,"SolidWorks, AutoCAD, MATLAB, Manufacturing",0,3
+151,Hemang Ravel,Mechanical,5.94,"Manufacturing, SolidWorks, AutoCAD, MATLAB",2,0
+152,Ikshita Thaker,Electronics,8.24,"STM32, VLSI, Arduino, C",1,1
+153,Mitesh Vaidya,Mechanical,5.63,"AutoCAD, MATLAB, Manufacturing, SolidWorks",1,1
+154,Aadhya Rai,Information Technology,7.16,"Excel, Linux, Java, SQL",1,3
+155,Anita Mani,Mechanical,8.27,"MATLAB, AutoCAD, SolidWorks, Manufacturing",6,2
+156,Inaya Ranganathan,Electronics,8.3,"MATLAB, STM32, VLSI, C++",3,0
+157,Jeevika Parikh,Mechanical,5.58,"SolidWorks, Manufacturing, MATLAB, AutoCAD",1,3
+158,Reva Din,Electronics,7.05,"C, C++, VLSI, MATLAB",5,1
+159,Zilmil Aurora,Computer Science,7.41,"HTML, JavaScript, Machine Learning, Java",6,0
+160,Osha Sankaran,Information Technology,8.19,"Python, JavaScript, Excel, Git",4,0
+161,Michael Khatri,Civil,5.65,"AutoCAD, Construction Management, STAAD Pro, Surveying",0,2
+162,Jatin Manda,Electronics,6.44,"C, MATLAB, PCB Design, Arduino",0,0
+163,Naksh Thakur,Electronics,7.68,"STM32, MATLAB, C++, VLSI",5,1
+164,Chandresh Krishnan,Mechanical,6.27,"MATLAB, Manufacturing, SolidWorks, AutoCAD",3,1
+165,Amol Shan,Electronics,9.76,"C++, VLSI, STM32, MATLAB",2,1
+166,Ekani Dhar,Civil,7.05,"AutoCAD, STAAD Pro, Surveying, Construction Management",5,2
+167,Geetika Pai,Civil,9.19,"STAAD Pro, Surveying, Construction Management, Revit",5,3
+168,Forum Sheth,Information Technology,6.33,"Excel, Git, JavaScript, Python",1,3
+169,Vanya Sibal,Electrical,9.18,"Embedded C, MATLAB, PLC, Power Systems",6,0
+170,Oliver Apte,Mechanical,7.65,"AutoCAD, SolidWorks, Manufacturing, MATLAB",4,3
+171,Yatan Srinivas,Information Technology,6.76,"Excel, JavaScript, Linux, Java",1,2
+172,Guneet Krishnan,Mechanical,9.75,"Manufacturing, MATLAB, SolidWorks, AutoCAD",2,3
+173,Qasim Mann,Computer Science,9.85,"Git, HTML, Python, CSS",1,2
+174,Aarna Bir,Electronics,5.84,"Arduino, C++, MATLAB, STM32",6,0
+175,Meghana Patel,Information Technology,9.73,"Linux, Java, Python, Excel",2,0
+176,Zinal Bhat,Electronics,9.26,"C, MATLAB, C++, STM32",6,3
+177,Garima Rattan,Civil,6.17,"STAAD Pro, Surveying, AutoCAD, Construction Management",6,2
+178,Tejas Rajagopal,Information Technology,6.99,"Excel, SQL, Linux, Java",6,2
+179,Krishna Kala,Electronics,6.31,"C++, PCB Design, C, STM32",0,0
+180,Chatura Bhatt,Information Technology,9.88,"Git, Linux, JavaScript, SQL",5,2
+181,Kevin Atwal,Information Technology,6.59,"SQL, Linux, Git, Java",1,1
+182,Forum Bhatnagar,Electrical,6.96,"Embedded C, Power Systems, PLC, MATLAB",5,3
+183,Wakeeta Gour,Information Technology,7.86,"Java, Git, Linux, SQL",4,1
+184,Jeet Thakkar,Information Technology,5.68,"Git, Java, Excel, JavaScript",1,0
+185,Ayaan Tank,Mechanical,7.17,"Manufacturing, AutoCAD, SolidWorks, MATLAB",5,3
+186,Harrison Sathe,Mechanical,7.72,"AutoCAD, Manufacturing, MATLAB, SolidWorks",1,0
+187,Yadavi Naidu,Information Technology,6.62,"Python, JavaScript, SQL, Git",5,0
+188,Noah Nagarajan,Electronics,6.97,"PCB Design, C++, STM32, MATLAB",1,2
+189,Harish Raj,Electrical,6.32,"PLC, Python, Power Systems, MATLAB",6,1
+190,Saanvi Dayal,Electrical,7.39,"PLC, Power Systems, Python, Embedded C",6,0
+191,Krishna Mangal,Electronics,7.02,"Arduino, C++, VLSI, C",6,0
+192,Unni Grover,Mechanical,5.73,"AutoCAD, Manufacturing, MATLAB, SolidWorks",5,1
+193,Kalpit Bhatia,Information Technology,8.32,"JavaScript, Python, Java, Git",0,2
+194,Michael Rastogi,Civil,6.4,"STAAD Pro, AutoCAD, Revit, Surveying",4,3
+195,Triveni Yohannan,Civil,9.35,"Surveying, AutoCAD, STAAD Pro, Revit",2,3
+196,Panini Lal,Electronics,8.08,"VLSI, C, PCB Design, STM32",4,1
+197,Niharika Pandit,Mechanical,9.07,"MATLAB, Manufacturing, AutoCAD, SolidWorks",4,0
+198,Panini Suresh,Mechanical,8.08,"Manufacturing, MATLAB, AutoCAD, SolidWorks",0,2
+199,Rajata Raval,Electronics,7.08,"STM32, Arduino, C++, MATLAB",3,3
+200,Girindra Khurana,Civil,7.65,"Surveying, Revit, AutoCAD, STAAD Pro",1,1
+201,Samaksh Garde,Computer Science,8.83,"Python, Machine Learning, Git, HTML",4,0
+202,Yasti Aurora,Electronics,9.88,"VLSI, MATLAB, C, C++",2,3
+203,Gavin Salvi,Computer Science,6.69,"Java, Python, JavaScript, CSS",1,1
+204,Lohit Sachar,Electrical,9.59,"MATLAB, Embedded C, Python, PLC",3,2
+205,Darika Vig,Mechanical,5.63,"AutoCAD, MATLAB, Manufacturing, SolidWorks",4,1
+206,Rachana Kanda,Civil,6.42,"STAAD Pro, Surveying, Construction Management, Revit",3,1
+207,Tarak Tara,Information Technology,7.65,"Python, Excel, Linux, Java",1,1
+208,Barkha Palla,Computer Science,7.86,"Java, Python, HTML, SQL",5,3
+209,Eiravati Vora,Computer Science,8.97,"JavaScript, Java, CSS, Python",5,1
+210,Owen Vasa,Electronics,5.95,"VLSI, C++, Arduino, C",3,2
+211,Bina Chaudhuri,Mechanical,7.39,"AutoCAD, SolidWorks, Manufacturing, MATLAB",2,2
+212,Neelima Khalsa,Electrical,6.25,"PLC, Embedded C, Power Systems, Python",5,2
+213,Sara Wason,Computer Science,8.08,"CSS, JavaScript, Git, HTML",3,2
+214,Lakshit Atwal,Electrical,9.92,"PLC, Python, MATLAB, Embedded C",4,1
+215,Wishi Seth,Information Technology,6.41,"JavaScript, SQL, Git, Linux",1,0
+216,Ekapad Lad,Civil,5.65,"Surveying, Construction Management, AutoCAD, Revit",0,0
+217,Nihal Kannan,Electrical,6.47,"Embedded C, MATLAB, PLC, Power Systems",5,1
+218,Qarin Zacharia,Electronics,6.29,"C, MATLAB, STM32, C++",1,3
+219,Widisha Sharma,Electrical,9.79,"PLC, Power Systems, MATLAB, Embedded C",3,2
+220,Dayita Mody,Mechanical,8.06,"SolidWorks, MATLAB, AutoCAD, Manufacturing",0,2
+221,Upma Venkatesh,Electronics,9.25,"MATLAB, PCB Design, STM32, VLSI",3,1
+222,Unni Mani,Electronics,6.87,"VLSI, C++, MATLAB, STM32",0,0
+223,Vritti Walia,Mechanical,5.66,"MATLAB, Manufacturing, SolidWorks, AutoCAD",4,3
+224,Dalaja Palla,Computer Science,6.45,"CSS, JavaScript, Java, Machine Learning",2,1
+225,Jeet Upadhyay,Computer Science,6.97,"Python, Machine Learning, HTML, Java",5,2
+226,Pooja Chander,Computer Science,6.39,"JavaScript, Git, Java, Machine Learning",1,3
+227,Isaac Nadig,Information Technology,8.99,"Excel, SQL, Python, Java",5,3
+228,Warjas Bhardwaj,Electrical,8.15,"PLC, MATLAB, Power Systems, Python",6,3
+229,Gavin Bala,Mechanical,7.29,"MATLAB, Manufacturing, AutoCAD, SolidWorks",2,0
+230,Yamini Bhasin,Electrical,9.79,"Python, Embedded C, MATLAB, PLC",0,3
+231,Manan Magar,Electronics,7.26,"STM32, PCB Design, VLSI, C",2,3
+232,Chanchal Chaudhuri,Electrical,7.6,"Embedded C, Python, Power Systems, PLC",3,0
+233,Aarav Lata,Electrical,6.73,"MATLAB, Python, PLC, Power Systems",5,1
+234,Aishani Goda,Electronics,9.69,"PCB Design, C++, C, VLSI",1,1
+235,Upadhriti Kumar,Civil,9.56,"AutoCAD, STAAD Pro, Revit, Construction Management",3,2
+236,Hema Dani,Electrical,7.05,"MATLAB, Python, Power Systems, PLC",0,1
+237,Maya Mannan,Civil,5.93,"AutoCAD, Construction Management, Surveying, Revit",1,3
+238,Ayaan Deshpande,Civil,6.81,"AutoCAD, STAAD Pro, Revit, Construction Management",4,2
+239,Hardik Walia,Electrical,6.61,"Embedded C, Python, Power Systems, PLC",6,1
+240,Pratyush Sahota,Civil,9.81,"STAAD Pro, Surveying, AutoCAD, Construction Management",3,1
+241,Yash Hans,Electrical,6.88,"Embedded C, PLC, Python, Power Systems",3,3
+242,Arjun Vala,Civil,8.23,"Surveying, STAAD Pro, AutoCAD, Construction Management",5,1
+243,Chatura Deol,Computer Science,9.2,"SQL, Machine Learning, JavaScript, CSS",3,1
+244,Oliver Seth,Mechanical,6.72,"MATLAB, AutoCAD, SolidWorks, Manufacturing",1,3
+245,Ekansh Palla,Mechanical,8.7,"SolidWorks, Manufacturing, AutoCAD, MATLAB",6,1
+246,Jonathan Datta,Information Technology,7.78,"Excel, JavaScript, Linux, Git",5,0
+247,Siddharth Naik,Electronics,9.65,"PCB Design, Arduino, C, STM32",1,0
+248,Bimala Mahajan,Civil,5.81,"AutoCAD, Construction Management, Revit, STAAD Pro",2,1
+249,Logan Sood,Civil,8.61,"Construction Management, STAAD Pro, Surveying, AutoCAD",4,0
+250,Nihal Dash,Mechanical,5.7,"SolidWorks, Manufacturing, AutoCAD, MATLAB",2,2
+251,Samesh Rao,Electrical,9.34,"MATLAB, Power Systems, Python, Embedded C",4,1
+252,Robert Mann,Electrical,9.57,"Power Systems, PLC, MATLAB, Embedded C",2,3
+253,Netra Bakshi,Civil,9.27,"AutoCAD, STAAD Pro, Surveying, Construction Management",0,1
+254,Saanvi Bhavsar,Information Technology,9.55,"SQL, Linux, Git, Java",4,0
+255,Warjas Palan,Mechanical,7.07,"MATLAB, SolidWorks, Manufacturing, AutoCAD",4,3
+256,Oni Rajagopal,Electrical,5.97,"MATLAB, Embedded C, Python, PLC",2,2
+257,Chandresh Oak,Civil,6.88,"Surveying, STAAD Pro, Revit, AutoCAD",0,3
+258,Hiral Pandit,Information Technology,6.84,"Excel, Python, Git, JavaScript",1,2
+259,Inaya Korpal,Electronics,8.31,"STM32, C++, Arduino, C",3,2
+260,Tejas Choudhary,Electronics,7.17,"C, VLSI, MATLAB, C++",1,3
+261,Avi Warrior,Civil,6.49,"STAAD Pro, AutoCAD, Construction Management, Revit",5,0
+262,Anthony Krish,Civil,7.42,"STAAD Pro, Construction Management, Surveying, AutoCAD",3,3
+263,Aayush Gopal,Electronics,8.71,"PCB Design, STM32, C++, Arduino",3,0
+264,Vanya Bakshi,Mechanical,6.07,"SolidWorks, Manufacturing, MATLAB, AutoCAD",1,3
+265,Akshay Sarma,Information Technology,6.31,"Linux, JavaScript, Java, SQL",0,0
+266,Bina Chowdhury,Electronics,8.92,"VLSI, Arduino, C, MATLAB",2,2
+267,Lohit Aurora,Electrical,7.05,"Python, Embedded C, PLC, MATLAB",5,0
+268,Janya Kaur,Computer Science,5.54,"Git, Python, Java, Machine Learning",2,2
+269,Wridesh Zachariah,Civil,6.64,"AutoCAD, Revit, Surveying, Construction Management",5,3
+270,Aradhana Luthra,Mechanical,9.85,"Manufacturing, SolidWorks, MATLAB, AutoCAD",5,2
+271,Amaira Thaker,Computer Science,6.4,"Python, Machine Learning, Java, HTML",4,3
+272,Kavya Chakraborty,Electrical,9.84,"Embedded C, PLC, Python, Power Systems",2,3
+273,Pushti Subramanian,Electronics,6.4,"C++, Arduino, C, PCB Design",2,0
+274,Aishani Goda,Information Technology,5.77,"Excel, SQL, Linux, Git",0,0
+275,Rehaan Sampath,Civil,9.8,"Revit, Construction Management, STAAD Pro, Surveying",2,0
+276,Ekani Lad,Electronics,7.69,"STM32, PCB Design, C, Arduino",5,2
+277,Watika Ghose,Electrical,9.91,"Embedded C, PLC, MATLAB, Power Systems",2,3
+278,Anusha Mitra,Mechanical,8.44,"MATLAB, AutoCAD, Manufacturing, SolidWorks",5,0
+279,Lucky Sibal,Computer Science,6.47,"Machine Learning, Git, CSS, Python",0,1
+280,Omisha Rama,Electrical,9.69,"MATLAB, PLC, Python, Embedded C",0,2
+281,Maanav Deo,Mechanical,6.7,"MATLAB, AutoCAD, SolidWorks, Manufacturing",5,3
+282,Jai Johal,Computer Science,5.94,"JavaScript, Java, SQL, CSS",0,1
+283,Ikbal Sagar,Civil,7.05,"Construction Management, AutoCAD, Revit, STAAD Pro",6,3
+284,Pushti Konda,Civil,9.72,"AutoCAD, STAAD Pro, Construction Management, Revit",4,3
+285,Yatin Ben,Information Technology,9.51,"Java, Git, Python, SQL",0,0
+286,Girish Sampath,Electronics,9.14,"PCB Design, Arduino, STM32, C++",6,2
+287,Ekavir Korpal,Civil,6.89,"Construction Management, AutoCAD, Surveying, STAAD Pro",2,1
+288,Sanaya Edwin,Civil,8.88,"STAAD Pro, Construction Management, Revit, Surveying",1,2
+289,Bhavani Narula,Civil,8.05,"Surveying, STAAD Pro, Construction Management, Revit",3,3
+290,Amaira Bhargava,Information Technology,5.82,"JavaScript, Linux, Git, Python",6,1
+291,Jagat Dasgupta,Information Technology,8.08,"Git, Java, Excel, Python",1,0
+292,Yuvraj Ghose,Computer Science,7.34,"SQL, Git, HTML, Python",0,3
+293,Krishna Chander,Electrical,9.53,"Embedded C, PLC, Python, Power Systems",1,1
+294,Avi Chawla,Computer Science,7.18,"Python, SQL, Machine Learning, JavaScript",4,3
+295,Chavvi Nadkarni,Electronics,9.89,"Arduino, MATLAB, STM32, VLSI",3,2
+296,Jatin Kamdar,Civil,9.31,"STAAD Pro, AutoCAD, Revit, Surveying",4,3
+297,Wahab Nigam,Information Technology,8.54,"SQL, Java, Linux, Python",5,2
+298,Pooja Balasubramanian,Electrical,7.76,"Embedded C, Power Systems, MATLAB, Python",4,3
+299,Omisha Brar,Mechanical,7.82,"MATLAB, Manufacturing, AutoCAD, SolidWorks",2,0
+300,Vasatika Chaudry,Electrical,5.98,"MATLAB, Python, PLC, Embedded C",4,3
+301,Aashi Sankar,Electronics,6.01,"Arduino, C, C++, STM32",3,3
+302,Vasudha Jhaveri,Computer Science,5.64,"Java, CSS, Machine Learning, HTML",1,0
+303,Zaitra Sule,Mechanical,6.69,"Manufacturing, MATLAB, SolidWorks, AutoCAD",4,3
+304,Dalaja Bawa,Civil,6.65,"Surveying, Revit, AutoCAD, STAAD Pro",1,0
+305,Balvan Chatterjee,Civil,7.26,"Construction Management, STAAD Pro, AutoCAD, Surveying",4,1
+306,Udarsh Lad,Civil,6.4,"Construction Management, Surveying, STAAD Pro, AutoCAD",4,3
+307,Lavanya Halder,Electrical,9.33,"Python, Embedded C, Power Systems, MATLAB",6,3
+308,Qushi Basak,Civil,5.92,"STAAD Pro, Revit, AutoCAD, Construction Management",5,1
+309,Leena Setty,Mechanical,7.56,"AutoCAD, MATLAB, SolidWorks, Manufacturing",6,0
+310,Onkar Hayer,Computer Science,6.49,"Machine Learning, Python, SQL, CSS",5,3
+311,Advay Taneja,Mechanical,9.31,"Manufacturing, SolidWorks, AutoCAD, MATLAB",2,2
+312,Vasatika Vaidya,Electrical,6.63,"Power Systems, PLC, Python, MATLAB",6,1
+313,Vinaya Babu,Electrical,6.91,"MATLAB, Embedded C, PLC, Power Systems",5,1
+314,Waida Iyengar,Civil,9.92,"STAAD Pro, Construction Management, AutoCAD, Revit",3,2
+315,Harish Chaudhary,Information Technology,9.05,"JavaScript, SQL, Linux, Java",6,2
+316,Abhiram Cheema,Computer Science,9.38,"JavaScript, CSS, Machine Learning, Git",5,0
+317,Bhavika Deep,Mechanical,7.71,"SolidWorks, Manufacturing, AutoCAD, MATLAB",3,2
+318,Bhanumati Mani,Electronics,6.59,"PCB Design, Arduino, C, C++",0,2
+319,Upasna Date,Mechanical,9.92,"Manufacturing, AutoCAD, MATLAB, SolidWorks",5,1
+320,Eshana Pillay,Civil,7.86,"STAAD Pro, AutoCAD, Revit, Surveying",5,3
+321,Lila Verma,Information Technology,8.11,"Python, SQL, JavaScript, Git",3,1
+322,Janya Sinha,Electronics,6.47,"C, C++, Arduino, VLSI",1,1
+323,Gautam Mani,Information Technology,9.7,"Git, SQL, Linux, Python",5,0
+324,Gopal Ganguly,Computer Science,9.11,"Java, SQL, Git, CSS",5,1
+325,Vidhi Ganesh,Civil,6.7,"Surveying, AutoCAD, Construction Management, Revit",5,1
+326,Nilima Bahl,Mechanical,6.4,"Manufacturing, AutoCAD, SolidWorks, MATLAB",5,3
+327,Sneha Lad,Information Technology,5.69,"Java, Excel, SQL, JavaScript",0,0
+328,Mekhala Ramanathan,Mechanical,9.63,"AutoCAD, MATLAB, SolidWorks, Manufacturing",1,1
+329,Praneel Mitter,Mechanical,9.42,"AutoCAD, MATLAB, SolidWorks, Manufacturing",6,2
+330,Urmi Gandhi,Information Technology,7.32,"Excel, Git, JavaScript, Python",2,0
+331,Xalak Dua,Electrical,6.6,"Embedded C, Power Systems, PLC, MATLAB",5,1
+332,Aachal Dara,Electronics,8.26,"STM32, PCB Design, VLSI, C",6,1
+333,Vasudha Sami,Electronics,7.19,"VLSI, Arduino, C++, MATLAB",2,2
+334,Ansh Mohan,Computer Science,7.45,"CSS, JavaScript, SQL, Git",3,1
+335,Widisha Raja,Mechanical,5.72,"MATLAB, AutoCAD, Manufacturing, SolidWorks",4,2
+336,Yochana Khalsa,Computer Science,8.3,"Machine Learning, Java, Python, JavaScript",3,2
+337,Mahika Dhawan,Computer Science,7.85,"Git, JavaScript, Java, SQL",2,2
+338,Teerth Rout,Electrical,5.76,"Embedded C, Power Systems, PLC, MATLAB",1,2
+339,Frederick Contractor,Mechanical,9.09,"SolidWorks, AutoCAD, Manufacturing, MATLAB",3,1
+340,Kalpit Lall,Electronics,8.18,"PCB Design, MATLAB, C++, Arduino",4,2
+341,Warinder Wason,Electronics,7.18,"MATLAB, Arduino, PCB Design, VLSI",3,3
+342,Charan Sabharwal,Computer Science,7.39,"Java, HTML, CSS, SQL",2,1
+343,Jasmit Ramesh,Civil,6.24,"STAAD Pro, Surveying, Revit, Construction Management",2,3
+344,Yamini Konda,Electrical,5.69,"Embedded C, Power Systems, Python, MATLAB",5,1
+345,Fiyaz Vig,Information Technology,6.8,"JavaScript, Git, SQL, Linux",2,3
+346,Chaman Devan,Information Technology,9.3,"Excel, SQL, Python, Java",6,0
+347,Aahana Tripathi,Computer Science,6.07,"Python, JavaScript, Machine Learning, Git",5,2
+348,Warda Dutt,Mechanical,7.94,"SolidWorks, AutoCAD, MATLAB, Manufacturing",6,0
+349,Varenya Sahota,Civil,6.75,"Construction Management, Revit, AutoCAD, Surveying",3,1
+350,Chakrika Muni,Information Technology,6.6,"Linux, Java, JavaScript, Git",3,3
+351,Yashodhara Sen,Electronics,9.0,"MATLAB, C++, PCB Design, C",6,2
+352,Warinder Arora,Information Technology,8.96,"Python, JavaScript, Java, Excel",3,1
+353,Charita Dutt,Electronics,6.26,"VLSI, MATLAB, STM32, C",3,1
+354,Amrita Bala,Electrical,9.2,"Python, Embedded C, MATLAB, PLC",3,0
+355,Lila Munshi,Information Technology,6.88,"SQL, Java, Git, JavaScript",6,3
+356,Ojas Gaba,Civil,8.34,"AutoCAD, Surveying, STAAD Pro, Revit",3,1
+357,Balveer Swaminathan,Information Technology,8.04,"Python, Java, Linux, JavaScript",5,2
+358,Raghav Ramaswamy,Electronics,9.2,"VLSI, PCB Design, C, MATLAB",3,2
+359,Avi Dhillon,Mechanical,6.22,"AutoCAD, SolidWorks, Manufacturing, MATLAB",2,1
+360,Imaran Wagle,Civil,9.86,"Surveying, AutoCAD, Construction Management, Revit",6,1
+361,Varenya Toor,Electronics,8.59,"STM32, C, C++, VLSI",6,1
+362,Liam Patel,Mechanical,5.5,"SolidWorks, AutoCAD, Manufacturing, MATLAB",3,1
+363,Arin Khatri,Civil,6.14,"AutoCAD, STAAD Pro, Surveying, Revit",5,0
+364,Ridhi Keer,Electronics,6.24,"STM32, C, Arduino, MATLAB",6,2
+365,Frederick Jhaveri,Information Technology,5.85,"Java, Excel, Python, Linux",5,2
+366,Omaja Wable,Computer Science,6.17,"HTML, Git, Machine Learning, Python",5,0
+367,Omkaar Chahal,Information Technology,8.74,"JavaScript, Java, Linux, SQL",2,0
+368,Victor Thakur,Civil,6.55,"Construction Management, AutoCAD, Surveying, STAAD Pro",6,3
+369,Xiti Patel,Information Technology,6.27,"Linux, Python, Java, SQL",1,0
+370,Abeer Sawhney,Mechanical,6.94,"MATLAB, AutoCAD, Manufacturing, SolidWorks",0,2
+371,Gaurav Dalal,Information Technology,7.33,"Linux, Java, SQL, JavaScript",1,2
+372,Sneha Verma,Computer Science,5.87,"SQL, Git, CSS, JavaScript",5,1
+373,Yatan Tara,Electrical,7.25,"Python, Embedded C, PLC, Power Systems",0,3
+374,Michael Savant,Mechanical,7.98,"MATLAB, SolidWorks, AutoCAD, Manufacturing",2,3
+375,Logan Koshy,Electrical,7.45,"Embedded C, Power Systems, Python, MATLAB",0,0
+376,Falguni Tak,Electronics,5.72,"PCB Design, STM32, VLSI, C++",5,2
+377,Janya Saraf,Mechanical,8.61,"Manufacturing, AutoCAD, MATLAB, SolidWorks",2,2
+378,Nisha Loyal,Computer Science,9.33,"Java, SQL, Python, JavaScript",2,0
+379,Tanvi Sandhu,Mechanical,7.07,"SolidWorks, Manufacturing, AutoCAD, MATLAB",0,1
+380,Nandini Kumer,Mechanical,5.75,"SolidWorks, MATLAB, AutoCAD, Manufacturing",1,1
+381,Rishi Kothari,Computer Science,8.35,"Java, JavaScript, CSS, HTML",2,1
+382,Ayaan Hayer,Mechanical,8.43,"MATLAB, AutoCAD, Manufacturing, SolidWorks",0,0
+383,Falak Pandit,Computer Science,9.83,"CSS, Machine Learning, SQL, Git",5,2
+384,Frado Patil,Mechanical,6.24,"Manufacturing, MATLAB, AutoCAD, SolidWorks",1,0
+385,Dipta Wagle,Mechanical,7.19,"AutoCAD, Manufacturing, SolidWorks, MATLAB",0,2
+386,Mitesh Chawla,Electronics,9.17,"C++, STM32, MATLAB, Arduino",1,0
+387,Laban Jani,Civil,7.73,"Revit, Surveying, Construction Management, AutoCAD",3,1
+388,Nakul Chandra,Civil,9.82,"Revit, Construction Management, STAAD Pro, Surveying",4,2
+389,Aarini Goyal,Electrical,9.19,"Python, Embedded C, MATLAB, PLC",5,1
+390,Aryan Biswas,Electrical,5.61,"Power Systems, Embedded C, PLC, MATLAB",1,3
+391,Christopher Wason,Electrical,5.73,"PLC, Power Systems, Python, MATLAB",3,2
+392,Odika Wadhwa,Electrical,9.34,"Python, Power Systems, PLC, MATLAB",5,3
+393,Lopa Zacharia,Electrical,6.12,"Power Systems, PLC, Embedded C, Python",2,0
+394,Ekavir Verma,Electronics,7.54,"VLSI, STM32, Arduino, C",3,1
+395,Oni Chauhan,Computer Science,7.95,"Git, Java, SQL, HTML",5,0
+396,Adya Kumar,Civil,7.38,"Revit, Surveying, AutoCAD, Construction Management",6,0
+397,Isaac Natt,Computer Science,9.15,"Python, JavaScript, Git, CSS",3,0
+398,Aarav Oak,Electronics,6.84,"C, PCB Design, STM32, C++",5,3
+399,Dalbir Nazareth,Computer Science,9.96,"Git, JavaScript, CSS, HTML",3,3
+400,Janya Jani,Civil,5.52,"AutoCAD, Surveying, Construction Management, STAAD Pro",6,2
+401,Siddharth Pingle,Electrical,9.55,"PLC, Embedded C, Python, Power Systems",4,2
+402,Brinda Dutta,Computer Science,7.94,"SQL, JavaScript, Git, CSS",2,0
+403,Charvi Sridhar,Civil,8.61,"Revit, Construction Management, Surveying, AutoCAD",0,1
+404,Mohini Kade,Electronics,7.9,"STM32, MATLAB, PCB Design, Arduino",3,1
+405,Lakshmi Saini,Mechanical,8.9,"AutoCAD, SolidWorks, MATLAB, Manufacturing",3,0
+406,Gopal Parmer,Electrical,9.33,"PLC, Power Systems, Embedded C, Python",3,2
+407,Yasti Joshi,Mechanical,7.64,"Manufacturing, MATLAB, AutoCAD, SolidWorks",6,1
+408,Hemang Bahri,Information Technology,6.01,"Python, Excel, Git, JavaScript",1,3
+409,Raksha Mangat,Electronics,8.47,"C++, STM32, MATLAB, VLSI",6,3
+410,Bahadurjit Dayal,Computer Science,6.41,"Java, Machine Learning, HTML, Git",0,3
+411,Warjas Borra,Information Technology,7.91,"Linux, Java, Git, SQL",5,3
+412,Balvan Barad,Computer Science,6.9,"JavaScript, CSS, SQL, Machine Learning",1,0
+413,Yatin Chad,Civil,8.94,"Construction Management, AutoCAD, STAAD Pro, Revit",5,2
+414,Amruta Bhagat,Computer Science,6.26,"Machine Learning, SQL, Java, JavaScript",1,2
+415,Libni Bobal,Mechanical,7.81,"SolidWorks, AutoCAD, MATLAB, Manufacturing",6,2
+416,Vrishti Bal,Electronics,8.54,"STM32, VLSI, PCB Design, Arduino",4,3
+417,Aashi Narula,Mechanical,7.9,"Manufacturing, AutoCAD, SolidWorks, MATLAB",1,2
+418,Irya Ravi,Electronics,8.11,"MATLAB, C++, VLSI, PCB Design",0,2
+419,Patrick Gulati,Electrical,9.75,"MATLAB, Python, Embedded C, Power Systems",3,1
+420,Ubika Ramanathan,Computer Science,7.4,"HTML, SQL, Machine Learning, CSS",0,1
+421,Warhi Chowdhury,Mechanical,8.16,"SolidWorks, Manufacturing, AutoCAD, MATLAB",5,1
+422,Suhani Mallick,Civil,6.71,"STAAD Pro, AutoCAD, Revit, Surveying",0,1
+423,Bhavani Dass,Electrical,7.94,"PLC, MATLAB, Embedded C, Python",4,0
+424,Nakul Ghose,Computer Science,8.33,"Python, JavaScript, CSS, HTML",5,2
+425,Balvan Keer,Electrical,7.45,"Power Systems, Embedded C, MATLAB, PLC",4,1
+426,Abeer Nayak,Mechanical,9.16,"AutoCAD, Manufacturing, MATLAB, SolidWorks",5,3
+427,Widisha Joshi,Mechanical,9.41,"Manufacturing, AutoCAD, SolidWorks, MATLAB",3,2
+428,Urvi Ranganathan,Electrical,5.72,"PLC, MATLAB, Python, Embedded C",4,2
+429,Siddharth Bhavsar,Electronics,5.73,"C, STM32, MATLAB, VLSI",0,0
+430,Yashoda Dhar,Information Technology,5.86,"JavaScript, Python, Git, Linux",4,3
+431,Omisha Sarin,Electrical,5.74,"MATLAB, Python, Power Systems, Embedded C",4,2
+432,Raghav Savant,Electronics,6.31,"STM32, Arduino, VLSI, PCB Design",4,1
+433,Yashica Gaba,Electrical,8.13,"PLC, MATLAB, Embedded C, Python",3,2
+434,Geetika Chander,Civil,9.09,"STAAD Pro, Revit, Construction Management, Surveying",5,0
+435,Fitan Prashad,Electrical,6.76,"MATLAB, PLC, Power Systems, Python",3,3
+436,Aarav Aurora,Electrical,9.59,"Python, MATLAB, Embedded C, Power Systems",1,3
+437,Gunbir Sathe,Computer Science,6.78,"CSS, Machine Learning, Git, Java",1,1
+438,Garima Patla,Information Technology,7.38,"Linux, JavaScript, Excel, Java",1,3
+439,Brijesh Loyal,Electronics,6.7,"MATLAB, C++, C, PCB Design",5,3
+440,Balhaar Savant,Civil,9.7,"Surveying, STAAD Pro, AutoCAD, Construction Management",1,1
+441,Jack Balay,Mechanical,9.31,"AutoCAD, SolidWorks, MATLAB, Manufacturing",4,1
+442,Amaira Naik,Computer Science,8.29,"Python, SQL, Java, CSS",0,0
+443,Janya Ganesan,Computer Science,9.55,"Git, Python, CSS, JavaScript",5,1
+444,Tejas Taneja,Computer Science,7.45,"SQL, Java, Git, CSS",3,2
+445,Krish Date,Computer Science,7.83,"Java, Git, CSS, Python",1,1
+446,Pooja Jha,Civil,5.7,"STAAD Pro, Surveying, AutoCAD, Revit",0,1
+447,Farhan Nadig,Electronics,6.37,"C, C++, STM32, Arduino",2,3
+448,Tanvi Mukhopadhyay,Electronics,7.28,"C++, MATLAB, VLSI, Arduino",6,2
+449,Dalbir Pathak,Electrical,7.36,"Embedded C, Power Systems, MATLAB, Python",6,0
+450,Oni Deol,Electronics,8.44,"C++, MATLAB, VLSI, STM32",4,0
+451,Qushi Sule,Electronics,8.13,"STM32, VLSI, Arduino, PCB Design",6,2
+452,Lakshit Kaul,Electrical,5.54,"PLC, MATLAB, Embedded C, Power Systems",0,0
+453,Charan Sethi,Civil,9.39,"AutoCAD, Construction Management, Revit, STAAD Pro",6,2
+454,Alexander Dubey,Electronics,9.52,"STM32, C, VLSI, C++",1,0
+455,Avi Buch,Civil,8.24,"STAAD Pro, AutoCAD, Revit, Surveying",3,0
+456,Balveer Prakash,Electronics,5.86,"Arduino, VLSI, C, PCB Design",1,2
+457,Vidhi Wable,Mechanical,7.31,"SolidWorks, Manufacturing, MATLAB, AutoCAD",4,0
+458,Ronith Bains,Civil,8.04,"STAAD Pro, Surveying, Revit, Construction Management",5,0
+459,Balendra Dubey,Information Technology,7.84,"Git, Linux, SQL, Python",5,0
+460,Ekiya Seth,Computer Science,6.78,"Git, HTML, Python, JavaScript",1,0
+461,Bhanumati Ganguly,Information Technology,6.26,"Java, JavaScript, Excel, SQL",1,0
+462,Unnati Sandhu,Electronics,8.73,"C++, STM32, VLSI, C",5,0
+463,Ayaan Shroff,Civil,9.84,"STAAD Pro, AutoCAD, Revit, Construction Management",6,0
+464,Omisha Srinivasan,Mechanical,5.88,"AutoCAD, Manufacturing, MATLAB, SolidWorks",1,2
+465,Darpan Rana,Computer Science,5.65,"Machine Learning, Git, SQL, CSS",4,1
+466,Mason Shroff,Electrical,6.97,"MATLAB, PLC, Python, Embedded C",4,0
+467,Jeet Garg,Civil,9.99,"Construction Management, STAAD Pro, AutoCAD, Revit",6,1
+468,Rushil Panchal,Information Technology,9.83,"Java, Excel, Git, Linux",1,1
+469,George Parekh,Civil,5.9,"Revit, Surveying, Construction Management, STAAD Pro",2,2
+470,Laksh Natarajan,Computer Science,7.88,"SQL, Machine Learning, Python, CSS",5,1
+471,Falguni Kadakia,Civil,9.7,"Revit, AutoCAD, Construction Management, Surveying",5,0
+472,Hitesh Bhavsar,Electrical,8.15,"Python, Embedded C, Power Systems, MATLAB",2,3
+473,Tara Issac,Civil,6.98,"Construction Management, Surveying, Revit, STAAD Pro",0,0
+474,Yasti Sura,Mechanical,6.71,"MATLAB, Manufacturing, SolidWorks, AutoCAD",2,2
+475,Om Wadhwa,Electrical,7.51,"Power Systems, Python, PLC, Embedded C",4,1
+476,Tripti Ratti,Mechanical,8.65,"SolidWorks, AutoCAD, Manufacturing, MATLAB",1,2
+477,Gaurang Kala,Computer Science,9.87,"SQL, JavaScript, HTML, Java",4,3
+478,Mahika Brar,Electrical,9.99,"Python, MATLAB, PLC, Embedded C",3,2
+479,Atharv Sankar,Mechanical,7.89,"Manufacturing, AutoCAD, MATLAB, SolidWorks",1,1
+480,Urvashi Bhatt,Civil,6.69,"Surveying, STAAD Pro, Revit, Construction Management",5,2
+481,Tarak Patla,Mechanical,6.56,"MATLAB, AutoCAD, SolidWorks, Manufacturing",0,1
+482,Widisha Keer,Mechanical,5.58,"SolidWorks, AutoCAD, MATLAB, Manufacturing",0,2
+483,Mekhala Ravi,Civil,5.78,"Revit, STAAD Pro, Construction Management, AutoCAD",0,3
+484,Nakul Joshi,Electrical,5.82,"PLC, Embedded C, MATLAB, Power Systems",3,3
+485,Irya Shenoy,Civil,9.95,"Revit, AutoCAD, Surveying, Construction Management",2,0
+486,Peter Taneja,Electronics,6.65,"VLSI, C++, MATLAB, C",4,0
+487,Yashasvi Yadav,Electrical,6.73,"Power Systems, Embedded C, MATLAB, Python",3,0
+488,Logan Bath,Information Technology,7.14,"Java, Excel, Python, SQL",6,2
+489,Qabil Iyer,Civil,9.27,"AutoCAD, Construction Management, STAAD Pro, Revit",1,2
+490,Tara Sawhney,Information Technology,6.69,"Git, Java, JavaScript, Python",3,1
+491,Triya Shanker,Information Technology,9.41,"Java, JavaScript, Linux, Python",5,1
+492,Samar Singhal,Electrical,7.49,"Embedded C, Power Systems, Python, PLC",1,3
+493,Udarsh Natt,Computer Science,9.85,"CSS, JavaScript, HTML, Python",0,1
+494,Aarna Mital,Electronics,7.21,"STM32, Arduino, PCB Design, MATLAB",6,3
+495,Ladli Kota,Electrical,8.85,"MATLAB, Embedded C, PLC, Python",0,2
+496,Januja Kata,Mechanical,9.09,"AutoCAD, MATLAB, SolidWorks, Manufacturing",0,3
+497,Manya Subramaniam,Civil,9.44,"STAAD Pro, Revit, Surveying, AutoCAD",0,2
+498,Karan Varty,Information Technology,9.15,"Excel, Git, Python, JavaScript",2,2
+499,Harini Das,Civil,9.81,"Surveying, AutoCAD, Revit, Construction Management",0,0
+500,Jack Dugar,Electrical,7.55,"MATLAB, Embedded C, Power Systems, Python",5,2
+501,Patrick Arya,Electrical,8.95,"Python, PLC, MATLAB, Power Systems",3,0
+502,Falan Gandhi,Electrical,8.51,"MATLAB, PLC, Embedded C, Power Systems",2,1
+503,Yadavi Dora,Electrical,9.45,"Power Systems, Python, PLC, MATLAB",3,3
+504,Onkar Kunda,Information Technology,7.1,"Git, SQL, JavaScript, Python",6,3
+505,Dhruv Dani,Computer Science,9.93,"JavaScript, Java, CSS, Git",1,3
+506,Dev Gopal,Civil,6.72,"STAAD Pro, Construction Management, Surveying, AutoCAD",3,3
+507,Wriddhish Deshmukh,Information Technology,6.06,"Java, Excel, JavaScript, SQL",0,1
+508,Rachita Krishna,Electrical,7.66,"Power Systems, Python, MATLAB, PLC",2,3
+509,Matthew Madan,Information Technology,7.5,"JavaScript, Excel, Java, Linux",0,3
+510,Bhavini Suri,Electrical,7.44,"Python, Embedded C, Power Systems, PLC",2,1
+511,Nathan Nazareth,Information Technology,9.12,"Git, Linux, JavaScript, Python",4,2
+512,Jeet Guha,Electrical,6.77,"Embedded C, Power Systems, Python, PLC",1,0
+513,Frederick Vig,Mechanical,5.87,"AutoCAD, MATLAB, SolidWorks, Manufacturing",3,2
+514,Mohini Mane,Civil,8.11,"Construction Management, Revit, Surveying, STAAD Pro",3,2
+515,Hamsini Dhawan,Civil,6.02,"Construction Management, Revit, STAAD Pro, AutoCAD",3,0
+516,Saanvi Garg,Computer Science,6.16,"Machine Learning, HTML, SQL, CSS",5,3
+517,Darika Kashyap,Mechanical,7.34,"MATLAB, Manufacturing, SolidWorks, AutoCAD",3,3
+518,Chasmum Viswanathan,Computer Science,8.23,"HTML, Java, SQL, JavaScript",2,1
+519,Pranav Kanda,Electrical,8.32,"MATLAB, Embedded C, Python, PLC",2,1
+520,Brinda Chada,Civil,6.18,"STAAD Pro, Surveying, Revit, Construction Management",1,0
+521,Vivaan Dewan,Electronics,6.51,"C, VLSI, Arduino, C++",4,1
+522,Samar Yohannan,Electronics,5.91,"MATLAB, C++, C, Arduino",3,1
+523,Vedika Madan,Computer Science,7.91,"Python, CSS, Git, Machine Learning",6,2
+524,Jyoti Khosla,Mechanical,5.56,"MATLAB, AutoCAD, Manufacturing, SolidWorks",0,3
+525,Eesha Koshy,Mechanical,8.71,"Manufacturing, MATLAB, SolidWorks, AutoCAD",5,1
+526,Brinda Uppal,Civil,8.05,"Construction Management, STAAD Pro, Revit, AutoCAD",6,1
+527,Panini Yohannan,Electrical,9.94,"Embedded C, PLC, Python, Power Systems",0,0
+528,Gagan Tank,Civil,5.74,"AutoCAD, Revit, Surveying, Construction Management",3,0
+529,Adweta Loke,Electronics,8.59,"MATLAB, C, STM32, C++",5,3
+530,Mekhala Rajan,Electrical,6.87,"Python, PLC, Power Systems, MATLAB",3,0
+531,Dalaja Amble,Electronics,9.03,"PCB Design, Arduino, VLSI, C++",2,1
+532,Aradhana Reddy,Computer Science,8.39,"CSS, Java, HTML, Python",1,3
+533,Bachittar Goda,Civil,6.3,"Construction Management, Revit, STAAD Pro, AutoCAD",1,2
+534,Edhitha Mody,Civil,6.22,"AutoCAD, Surveying, Revit, Construction Management",4,3
+535,Tanvi Arora,Civil,8.12,"AutoCAD, STAAD Pro, Surveying, Revit",5,1
+536,Unni Morar,Computer Science,9.48,"CSS, HTML, JavaScript, Python",5,1
+537,Arin Mukherjee,Mechanical,5.91,"MATLAB, AutoCAD, SolidWorks, Manufacturing",4,2
+538,Hiral Babu,Mechanical,6.88,"AutoCAD, MATLAB, Manufacturing, SolidWorks",6,3
+539,Baljiwan Bera,Information Technology,9.11,"Excel, Git, SQL, Java",3,2
+540,Naveen Saran,Computer Science,5.83,"Python, Java, Git, Machine Learning",2,0
+541,Faraj Sharaf,Electronics,9.42,"MATLAB, STM32, VLSI, Arduino",3,3
+542,Yahvi Kant,Computer Science,7.79,"JavaScript, Git, Java, HTML",5,1
+543,Yasti Dixit,Civil,6.11,"Surveying, Revit, AutoCAD, Construction Management",6,1
+544,Timothy Nanda,Electronics,6.48,"MATLAB, C, PCB Design, C++",0,3
+545,Nandini Baral,Electrical,7.36,"Python, Embedded C, PLC, Power Systems",6,3
+546,Reva Atwal,Civil,8.38,"Surveying, Revit, AutoCAD, Construction Management",5,3
+547,Riya Bahri,Electrical,5.62,"Python, MATLAB, Power Systems, PLC",3,2
+548,Dayamai Sekhon,Civil,9.62,"Revit, Construction Management, STAAD Pro, Surveying",6,2
+549,Praneel Venkatesh,Computer Science,8.43,"HTML, CSS, Git, SQL",0,2
+550,Pranav Kothari,Information Technology,7.07,"Excel, JavaScript, SQL, Python",4,2
+551,Vihaan Nagi,Computer Science,6.45,"Machine Learning, Java, Python, HTML",1,1
+552,Umang Yogi,Electrical,7.44,"Power Systems, Embedded C, Python, MATLAB",5,3
+553,Vaishnavi Sastry,Information Technology,8.15,"Excel, JavaScript, Linux, Python",2,3
+554,Harrison Raval,Mechanical,6.98,"MATLAB, SolidWorks, Manufacturing, AutoCAD",3,3
+555,Hema Gole,Civil,6.87,"AutoCAD, Revit, STAAD Pro, Surveying",0,0
+556,Ridhi Mukhopadhyay,Electronics,7.43,"MATLAB, C++, PCB Design, Arduino",4,0
+557,Anika Barad,Civil,7.05,"Revit, Construction Management, Surveying, AutoCAD",4,2
+558,Michael Taneja,Information Technology,7.03,"SQL, Java, Git, JavaScript",0,2
+559,Ekalinga Barman,Mechanical,6.32,"MATLAB, AutoCAD, SolidWorks, Manufacturing",0,3
+560,Tamanna Chanda,Computer Science,7.3,"Python, JavaScript, Java, SQL",4,3
+561,Garima Sarraf,Electrical,8.91,"Power Systems, Python, MATLAB, PLC",2,3
+562,Nihal Hari,Information Technology,6.0,"Python, Git, JavaScript, Linux",2,0
+563,Simon Patel,Electrical,7.79,"Embedded C, Power Systems, Python, MATLAB",2,2
+564,Udarsh Mani,Electrical,6.27,"Python, MATLAB, PLC, Power Systems",2,1
+565,Madhav Banerjee,Civil,7.98,"STAAD Pro, AutoCAD, Revit, Surveying",2,0
+566,Pooja Kota,Electronics,8.2,"PCB Design, STM32, VLSI, C",2,0
+567,Nathaniel Sami,Electronics,6.23,"VLSI, MATLAB, C++, C",1,1
+568,Madhavi Malhotra,Electrical,9.97,"Embedded C, Power Systems, PLC, Python",1,3
+569,Ranbir Kuruvilla,Information Technology,7.7,"Python, Excel, JavaScript, Java",6,3
+570,Indali Peri,Electronics,9.54,"C++, C, Arduino, VLSI",5,2
+571,Mekhala Chaudhry,Electrical,9.52,"MATLAB, Python, PLC, Embedded C",2,3
+572,Ekansh Naidu,Mechanical,6.75,"SolidWorks, Manufacturing, MATLAB, AutoCAD",5,1
+573,Lajita Seshadri,Electronics,9.64,"STM32, C++, PCB Design, MATLAB",3,0
+574,Jacob Din,Information Technology,7.71,"Git, Linux, SQL, Java",5,1
+575,Jagvi Sankar,Electrical,8.69,"Python, PLC, MATLAB, Embedded C",3,3
+576,Ekani Saini,Civil,5.85,"Construction Management, Surveying, Revit, STAAD Pro",6,1
+577,Samar Kanda,Electronics,7.51,"C++, VLSI, PCB Design, C",2,2
+578,Wyatt Tara,Civil,9.62,"AutoCAD, STAAD Pro, Surveying, Construction Management",6,0
+579,Quincy Chawla,Mechanical,7.03,"SolidWorks, MATLAB, AutoCAD, Manufacturing",2,1
+580,Ishani Khosla,Computer Science,9.21,"Git, CSS, SQL, HTML",2,2
+581,Madhav Chatterjee,Electrical,8.06,"PLC, Python, Embedded C, MATLAB",2,2
+582,Chaitaly Mukherjee,Information Technology,9.77,"Python, JavaScript, Excel, SQL",0,1
+583,Ekanta Handa,Information Technology,8.52,"Java, SQL, Git, Excel",2,1
+584,Praneel Deep,Electrical,6.71,"PLC, Power Systems, Embedded C, MATLAB",6,1
+585,Kai Gera,Information Technology,8.04,"Linux, JavaScript, Python, Java",6,2
+586,Banjeet Samra,Information Technology,8.83,"Git, Java, Python, Excel",5,1
+587,Ekalinga Arora,Information Technology,6.78,"JavaScript, Linux, Java, SQL",5,1
+588,Faris Soman,Mechanical,9.22,"MATLAB, AutoCAD, SolidWorks, Manufacturing",3,3
+589,Elijah Chad,Information Technology,7.93,"Linux, Java, JavaScript, Git",1,3
+590,Adya Dyal,Electrical,9.21,"Embedded C, MATLAB, Power Systems, PLC",4,1
+591,Faras Randhawa,Electronics,9.62,"STM32, Arduino, VLSI, PCB Design",0,0
+592,Aarini Deo,Mechanical,9.43,"SolidWorks, Manufacturing, MATLAB, AutoCAD",0,0
+593,Laban Krishnamurthy,Civil,8.09,"Revit, STAAD Pro, Construction Management, AutoCAD",5,3
+594,Joshua Bahl,Computer Science,8.45,"Git, CSS, Python, JavaScript",5,2
+595,Amaira Divan,Electrical,6.07,"Python, PLC, Power Systems, Embedded C",0,1
+596,Vaishnavi Nazareth,Mechanical,6.2,"AutoCAD, MATLAB, Manufacturing, SolidWorks",6,0
+597,Yadavi D’Alia,Civil,8.44,"STAAD Pro, AutoCAD, Revit, Construction Management",0,2
+598,Arin Dubey,Civil,9.06,"Revit, STAAD Pro, AutoCAD, Surveying",0,3
+599,Vrinda Sampath,Computer Science,8.78,"Git, CSS, JavaScript, HTML",4,2
+600,Advay Bassi,Civil,6.37,"STAAD Pro, Revit, AutoCAD, Construction Management",0,3
+601,Mitali Halder,Mechanical,7.12,"MATLAB, SolidWorks, AutoCAD, Manufacturing",5,3
+602,Ikshita Soni,Mechanical,9.92,"Manufacturing, AutoCAD, SolidWorks, MATLAB",4,3
+603,Rachita Tailor,Information Technology,5.63,"Python, Excel, Java, Git",2,1
+604,Anusha Barad,Information Technology,6.59,"Python, Git, Excel, SQL",3,1
+605,Vasana Yogi,Mechanical,5.89,"SolidWorks, MATLAB, Manufacturing, AutoCAD",2,0
+606,Omya Ganesh,Computer Science,9.13,"CSS, Git, HTML, Machine Learning",5,3
+607,Amruta Pillai,Civil,9.92,"Construction Management, Revit, STAAD Pro, Surveying",2,3
+608,Meghana Chaudhry,Electronics,7.97,"C, MATLAB, STM32, PCB Design",1,1
+609,Chatura Kota,Information Technology,5.62,"SQL, Excel, JavaScript, Git",1,3
+610,Samesh Varkey,Information Technology,8.21,"Python, Excel, Linux, JavaScript",6,0
+611,Ranveer Loyal,Electrical,5.72,"Embedded C, MATLAB, Power Systems, Python",4,0
+612,Chaaya Mammen,Electrical,6.64,"Power Systems, MATLAB, Embedded C, PLC",0,3
+613,Tanveer Seth,Information Technology,7.13,"Java, Linux, Excel, Git",6,2
+614,Manbir Wadhwa,Electrical,9.61,"MATLAB, PLC, Power Systems, Embedded C",1,0
+615,Aadhya Murty,Electrical,7.6,"PLC, Embedded C, Python, MATLAB",3,2
+616,Faras Srivastava,Information Technology,7.83,"JavaScript, Java, Python, Excel",5,1
+617,Inaya Gade,Electronics,9.7,"VLSI, PCB Design, C++, Arduino",3,1
+618,Raghav Nigam,Computer Science,5.71,"Machine Learning, CSS, JavaScript, Git",5,3
+619,Oliver Kurian,Mechanical,7.47,"SolidWorks, AutoCAD, MATLAB, Manufacturing",1,2
+620,Faqid Chacko,Electrical,8.65,"MATLAB, PLC, Python, Power Systems",4,3
+621,Karan Sandhu,Civil,7.72,"AutoCAD, Surveying, Construction Management, STAAD Pro",0,2
+622,Parth Edwin,Electrical,7.37,"Python, MATLAB, PLC, Power Systems",1,2
+623,Raagini Sridhar,Electrical,9.13,"Power Systems, Python, Embedded C, MATLAB",0,2
+624,Ekapad Bhatnagar,Information Technology,7.39,"Linux, Git, Excel, SQL",3,2
+625,Jeet Jhaveri,Information Technology,6.72,"Linux, Java, Git, JavaScript",5,1
+626,Ekavir Kade,Civil,9.3,"Construction Management, Revit, STAAD Pro, AutoCAD",3,0
+627,Balhaar Barad,Electronics,6.93,"Arduino, C, STM32, VLSI",4,3
+628,Nathaniel Chacko,Mechanical,7.0,"Manufacturing, MATLAB, SolidWorks, AutoCAD",3,1
+629,Jatin Pandya,Computer Science,7.52,"Java, Machine Learning, CSS, Git",2,2
+630,Rushil Bansal,Electrical,7.07,"Power Systems, MATLAB, Embedded C, Python",1,0
+631,Jasmit Tella,Electrical,7.32,"Embedded C, Power Systems, Python, PLC",1,1
+632,Saksham Bandi,Civil,5.76,"Revit, Construction Management, STAAD Pro, Surveying",1,1
+633,Inaya Chawla,Computer Science,6.53,"Git, Python, Java, Machine Learning",6,0
+634,Ojasvi Comar,Mechanical,7.24,"SolidWorks, AutoCAD, MATLAB, Manufacturing",3,0
+635,Advay Devan,Computer Science,6.73,"Python, Machine Learning, SQL, Git",3,2
+636,Xalak Mann,Information Technology,6.1,"Linux, JavaScript, Python, Java",0,1
+637,Damyanti Aurora,Information Technology,9.79,"SQL, Linux, Git, Java",1,2
+638,Vedhika Balasubramanian,Information Technology,5.71,"Excel, Java, JavaScript, Linux",0,2
+639,Jackson Lad,Electrical,8.49,"PLC, Python, MATLAB, Power Systems",3,2
+640,Omaja Mohanty,Electrical,8.29,"Python, Embedded C, PLC, Power Systems",5,1
+641,Amara Narain,Electronics,9.76,"MATLAB, STM32, VLSI, C",4,3
+642,Wriddhish Rajan,Civil,7.76,"AutoCAD, STAAD Pro, Surveying, Revit",2,3
+643,Gunbir Pathak,Information Technology,8.14,"Excel, Git, JavaScript, SQL",6,3
+644,Chaitanya Khosla,Computer Science,7.65,"Python, SQL, Machine Learning, Git",4,3
+645,Isaiah Mane,Electronics,6.56,"PCB Design, C, Arduino, VLSI",5,2
+646,Nitara Doctor,Electronics,6.53,"VLSI, C++, STM32, MATLAB",0,3
+647,Chatura Chawla,Computer Science,8.91,"CSS, JavaScript, HTML, Python",5,0
+648,Falak Chakraborty,Mechanical,8.53,"SolidWorks, MATLAB, Manufacturing, AutoCAD",6,0
+649,Fiyaz Venkatesh,Electronics,6.59,"STM32, VLSI, C++, C",4,2
+650,Rushil Swaminathan,Civil,5.52,"Revit, Construction Management, AutoCAD, STAAD Pro",6,1
+651,Manthan Contractor,Electronics,9.96,"STM32, PCB Design, MATLAB, C",1,2
+652,Wakeeta Butala,Mechanical,9.02,"Manufacturing, SolidWorks, AutoCAD, MATLAB",4,3
+653,Nirja Ramakrishnan,Computer Science,8.74,"JavaScript, CSS, Java, Machine Learning",4,1
+654,Arjun Mallick,Civil,8.62,"Surveying, Construction Management, AutoCAD, Revit",4,0
+655,Matthew Zachariah,Civil,9.15,"Revit, Surveying, STAAD Pro, Construction Management",3,2
+656,Nihal Walla,Mechanical,9.92,"MATLAB, AutoCAD, Manufacturing, SolidWorks",5,2
+657,Kala Nagarajan,Information Technology,8.12,"Python, Excel, Java, JavaScript",1,2
+658,Pranav Seth,Computer Science,7.32,"Machine Learning, Git, CSS, SQL",2,2
+659,Yatin Sahota,Electronics,5.67,"C, C++, STM32, PCB Design",0,2
+660,Ansh Banerjee,Electrical,7.56,"PLC, Power Systems, Python, Embedded C",2,3
+661,Gagan Kant,Civil,6.08,"AutoCAD, Surveying, Revit, Construction Management",2,1
+662,Dayita Mander,Electrical,9.66,"MATLAB, Python, Embedded C, PLC",3,2
+663,Chameli Dada,Civil,8.97,"Revit, STAAD Pro, Surveying, AutoCAD",5,1
+664,Samesh Iyer,Information Technology,8.13,"SQL, Python, JavaScript, Java",1,3
+665,Saksham Grover,Information Technology,8.97,"SQL, Java, Excel, Linux",3,2
+666,Naveen Soman,Mechanical,6.83,"SolidWorks, MATLAB, AutoCAD, Manufacturing",2,3
+667,Eshana Dewan,Electrical,9.12,"MATLAB, Power Systems, Embedded C, PLC",4,2
+668,Dalaja Sunder,Electronics,7.45,"Arduino, PCB Design, VLSI, C",2,3
+669,Daniel Bali,Computer Science,8.24,"Java, Machine Learning, HTML, JavaScript",6,1
+670,Dhriti Sodhi,Civil,7.31,"STAAD Pro, Revit, Surveying, AutoCAD",0,1
+671,Netra Ahuja,Computer Science,9.85,"SQL, JavaScript, Python, Java",5,0
+672,Chaitanya Chowdhury,Civil,8.95,"STAAD Pro, Surveying, Construction Management, AutoCAD",2,3
+673,Libni Koshy,Information Technology,7.0,"Git, Linux, Java, Python",0,3
+674,Dalaja Panchal,Information Technology,8.92,"SQL, Git, JavaScript, Java",1,3
+675,Abha Bhargava,Information Technology,8.87,"Git, Excel, SQL, Python",3,1
+676,Ridhi Chaudhary,Electronics,7.67,"C, C++, STM32, VLSI",2,3
+677,Charita Mander,Mechanical,8.06,"AutoCAD, MATLAB, Manufacturing, SolidWorks",4,1
+678,Hamsini Balan,Computer Science,8.59,"Python, Java, Machine Learning, CSS",6,0
+679,Mohini Singhal,Information Technology,6.15,"Git, Python, Linux, Excel",1,2
+680,Vaishnavi Shukla,Electrical,8.51,"PLC, Power Systems, Python, Embedded C",2,2
+681,Wishi Sahni,Information Technology,7.71,"Python, Git, SQL, Linux",4,2
+682,Fiyaz Verma,Electrical,7.89,"PLC, Python, MATLAB, Embedded C",6,2
+683,Nimrat Chatterjee,Electrical,5.96,"Python, PLC, Embedded C, MATLAB",0,2
+684,Faqid Thakur,Mechanical,9.39,"Manufacturing, AutoCAD, SolidWorks, MATLAB",6,1
+685,Vasudha Saha,Civil,8.43,"AutoCAD, Construction Management, STAAD Pro, Surveying",3,3
+686,Barkha Majumdar,Information Technology,5.53,"Git, Python, JavaScript, Excel",5,0
+687,Gaurang Madan,Information Technology,8.46,"Git, SQL, Excel, Linux",6,2
+688,Chameli Jain,Electronics,6.73,"Arduino, STM32, C, VLSI",5,3
+689,Faqid Solanki,Computer Science,9.75,"Python, SQL, JavaScript, Java",5,1
+690,Sara Kant,Mechanical,9.58,"AutoCAD, Manufacturing, SolidWorks, MATLAB",4,3
+691,Neelima Saini,Electronics,9.51,"PCB Design, C++, STM32, Arduino",3,0
+692,Dayamai Tandon,Civil,7.18,"STAAD Pro, Construction Management, AutoCAD, Surveying",1,2
+693,Aadi Amble,Civil,8.68,"Surveying, Revit, STAAD Pro, Construction Management",3,1
+694,Sathvik Mohan,Electrical,9.34,"Python, MATLAB, Embedded C, PLC",0,1
+695,Omya Narang,Information Technology,9.83,"Java, Git, Python, Linux",2,1
+696,George Chahal,Civil,8.25,"AutoCAD, Surveying, Revit, Construction Management",4,3
+697,Upasna Pandit,Mechanical,6.08,"Manufacturing, SolidWorks, AutoCAD, MATLAB",2,3
+698,Raksha Kurian,Electrical,7.78,"MATLAB, Embedded C, Python, PLC",2,3
+699,Maanav Solanki,Information Technology,6.08,"Python, Excel, Linux, Git",4,1
+700,Widisha Gopal,Computer Science,8.89,"Java, Git, HTML, JavaScript",2,3
+701,Ojasvi Subramaniam,Electrical,7.49,"PLC, Python, Embedded C, MATLAB",3,3
+702,Jonathan Dash,Computer Science,8.66,"SQL, Java, Python, CSS",1,1
+703,Tanvi Tara,Electronics,9.49,"STM32, C, VLSI, C++",0,1
+704,Madhav Hayer,Information Technology,7.21,"SQL, Java, Excel, Python",3,2
+705,Ucchal Shanker,Information Technology,5.7,"Python, Linux, Git, Excel",1,1
+706,Isaac Deshpande,Civil,5.99,"Revit, STAAD Pro, Surveying, AutoCAD",5,2
+707,Meghana Suresh,Electronics,8.71,"STM32, C++, C, MATLAB",3,3
+708,Jhalak Salvi,Electrical,9.11,"Power Systems, Python, MATLAB, Embedded C",5,0
+709,Aishani Bose,Electrical,7.37,"Power Systems, PLC, Embedded C, Python",4,1
+710,Tanmayi Devi,Information Technology,6.14,"Java, JavaScript, Excel, Git",3,2
+711,Amruta Chandran,Electrical,6.28,"Python, PLC, Embedded C, MATLAB",2,0
+712,Charita Sangha,Electronics,7.75,"C, STM32, VLSI, Arduino",3,2
+713,Vihaan Viswanathan,Information Technology,8.52,"Git, SQL, Linux, Python",6,0
+714,Zaitra Chaudhry,Mechanical,9.42,"MATLAB, SolidWorks, AutoCAD, Manufacturing",1,1
+715,Pratyush Johal,Civil,8.38,"Surveying, Construction Management, STAAD Pro, AutoCAD",4,0
+716,Nathaniel Narasimhan,Computer Science,6.08,"SQL, HTML, Git, JavaScript",6,1
+717,Akshay Dixit,Mechanical,6.73,"MATLAB, Manufacturing, SolidWorks, AutoCAD",0,2
+718,Anjali Jayaraman,Electronics,5.87,"C++, MATLAB, VLSI, PCB Design",3,3
+719,Vritti Kale,Computer Science,7.92,"Java, HTML, Git, JavaScript",4,1
+720,Rayaan Goyal,Mechanical,5.72,"AutoCAD, Manufacturing, SolidWorks, MATLAB",2,0
+721,Owen Chopra,Information Technology,9.88,"Excel, SQL, Java, Git",5,3
+722,Kavya Mishra,Information Technology,6.64,"Linux, SQL, Excel, Python",4,1
+723,Ranveer Bawa,Mechanical,9.96,"SolidWorks, AutoCAD, MATLAB, Manufacturing",5,3
+724,Turvi Grover,Information Technology,9.37,"JavaScript, Git, Excel, Java",1,3
+725,Noah Mander,Mechanical,8.19,"AutoCAD, Manufacturing, SolidWorks, MATLAB",2,2
+726,Aadi Sridhar,Computer Science,9.57,"Python, Machine Learning, Java, SQL",5,3
+727,Oni Nagi,Mechanical,6.4,"SolidWorks, AutoCAD, MATLAB, Manufacturing",0,3
+728,Ikshita Dey,Electronics,8.52,"C, STM32, VLSI, Arduino",4,3
+729,Vamakshi Sant,Electrical,6.15,"Power Systems, MATLAB, Python, PLC",0,3
+730,Zarna Pandya,Electronics,6.2,"MATLAB, PCB Design, C, STM32",4,1
+731,Warjas Grover,Mechanical,8.0,"Manufacturing, MATLAB, AutoCAD, SolidWorks",6,3
+732,Warda Bhasin,Civil,7.54,"AutoCAD, Surveying, Construction Management, STAAD Pro",0,3
+733,Ansh Minhas,Civil,6.76,"Construction Management, AutoCAD, STAAD Pro, Surveying",4,3
+734,Tamanna Seshadri,Computer Science,8.56,"HTML, Machine Learning, JavaScript, Python",5,3
+735,Ethan Kar,Computer Science,7.39,"SQL, Git, Java, Machine Learning",5,0
+736,Brinda Dalal,Civil,6.58,"Construction Management, STAAD Pro, AutoCAD, Surveying",6,0
+737,Joshua Narang,Electrical,5.6,"Python, MATLAB, Embedded C, Power Systems",1,1
+738,Manthan Sethi,Civil,7.49,"Surveying, AutoCAD, STAAD Pro, Revit",5,0
+739,Rajata Seth,Civil,9.47,"Construction Management, STAAD Pro, Surveying, AutoCAD",5,2
+740,Charita Saraf,Civil,7.37,"Revit, STAAD Pro, Construction Management, AutoCAD",5,2
+741,Zayyan Bedi,Electrical,8.69,"Embedded C, PLC, Python, MATLAB",6,2
+742,Sanya Pingle,Mechanical,7.81,"SolidWorks, Manufacturing, MATLAB, AutoCAD",2,3
+743,Hemal Keer,Electrical,6.5,"MATLAB, Embedded C, Python, Power Systems",6,3
+744,Lipika Krishna,Mechanical,9.39,"Manufacturing, SolidWorks, MATLAB, AutoCAD",5,2
+745,Harshil Yohannan,Computer Science,7.9,"Git, Java, Python, SQL",6,3
+746,Alka Baral,Computer Science,5.76,"SQL, Machine Learning, HTML, JavaScript",5,1
+747,Owen Parekh,Mechanical,8.03,"Manufacturing, MATLAB, AutoCAD, SolidWorks",2,1
+748,Ranveer Joshi,Electrical,8.44,"MATLAB, Embedded C, Python, PLC",0,3
+749,Amaira Kannan,Information Technology,9.21,"Python, Excel, JavaScript, Java",4,3
+750,Dayita Golla,Computer Science,5.81,"Git, HTML, CSS, JavaScript",4,0
+751,Aadi More,Information Technology,7.63,"Python, Java, Linux, Git",2,0
+752,Dev Mannan,Electronics,8.32,"PCB Design, STM32, Arduino, C",0,2
+753,Yatin Dubey,Civil,5.5,"STAAD Pro, Construction Management, Revit, Surveying",5,1
+754,Falguni Master,Mechanical,8.83,"AutoCAD, Manufacturing, SolidWorks, MATLAB",4,3
+755,Raksha Bala,Electrical,7.83,"Embedded C, Python, PLC, MATLAB",2,2
+756,Indali Sarin,Civil,7.23,"AutoCAD, Surveying, STAAD Pro, Construction Management",5,1
+757,Upadhriti Prasad,Mechanical,5.65,"SolidWorks, MATLAB, Manufacturing, AutoCAD",0,0
+758,Samuel Saran,Information Technology,9.73,"Java, JavaScript, Git, Linux",5,0
+759,Mohammed Ranganathan,Computer Science,8.67,"JavaScript, Git, HTML, Machine Learning",0,3
+760,Luke Pal,Computer Science,9.11,"JavaScript, HTML, Git, Python",1,1
+761,Panini Raja,Mechanical,7.98,"MATLAB, SolidWorks, Manufacturing, AutoCAD",1,0
+762,Harsh Devan,Computer Science,9.13,"SQL, Python, Git, Machine Learning",2,3
+763,Aarna Sekhon,Civil,7.54,"Construction Management, Revit, AutoCAD, STAAD Pro",1,0
+764,Zashil Garde,Computer Science,6.47,"Java, Git, SQL, HTML",4,2
+765,Gaurangi Nigam,Electronics,9.42,"Arduino, MATLAB, PCB Design, C",2,2
+766,Gayathri Varughese,Computer Science,6.94,"Java, Python, Machine Learning, CSS",0,3
+767,Anthony Vig,Electronics,6.24,"Arduino, VLSI, STM32, C++",0,3
+768,Lajita Mitra,Mechanical,6.07,"AutoCAD, SolidWorks, MATLAB, Manufacturing",6,3
+769,Bhavna Nori,Civil,8.61,"Construction Management, STAAD Pro, AutoCAD, Revit",3,1
+770,Ranveer Walia,Electronics,5.76,"Arduino, PCB Design, VLSI, C",1,1
+771,Jagat Dhar,Mechanical,9.45,"Manufacturing, MATLAB, AutoCAD, SolidWorks",0,3
+772,Avni Kara,Computer Science,5.81,"Machine Learning, Git, CSS, SQL",0,2
+773,Arya Dyal,Information Technology,8.65,"Excel, Linux, Git, Python",0,2
+774,Madhav Ramesh,Information Technology,9.8,"Excel, SQL, Git, Linux",0,0
+775,Urishilla Butala,Computer Science,9.96,"Python, Java, HTML, CSS",1,3
+776,Daksh Koshy,Mechanical,9.19,"AutoCAD, SolidWorks, MATLAB, Manufacturing",3,2
+777,Bhavna Kibe,Information Technology,6.88,"Python, Linux, Excel, SQL",0,3
+778,Arya Sodhi,Civil,8.86,"AutoCAD, Surveying, Revit, Construction Management",1,0
+779,Adweta Pillai,Civil,7.26,"Revit, AutoCAD, Construction Management, STAAD Pro",0,0
+780,Jyoti Ben,Electrical,8.02,"Python, Power Systems, Embedded C, MATLAB",2,1
+781,Ojasvi Sharma,Information Technology,5.62,"Linux, Python, Excel, JavaScript",1,0
+782,Eiravati Rajagopal,Information Technology,7.15,"Linux, Python, Git, JavaScript",2,2
+783,Falan Hayer,Civil,8.56,"Construction Management, AutoCAD, Revit, STAAD Pro",1,2
+784,Nisha Mani,Electronics,6.28,"C, VLSI, C++, PCB Design",4,1
+785,Chatura Patla,Mechanical,8.32,"MATLAB, Manufacturing, SolidWorks, AutoCAD",3,2
+786,Arjun Brar,Computer Science,8.28,"Java, Python, SQL, JavaScript",2,2
+787,Dhriti Parmar,Electronics,7.21,"MATLAB, C, VLSI, C++",0,3
+788,Ojas Venkatesh,Electronics,9.53,"C++, MATLAB, PCB Design, VLSI",0,1
+789,Om Sani,Electronics,7.83,"MATLAB, VLSI, C++, C",2,0
+790,Rachana Grover,Information Technology,9.15,"Python, Git, Java, Linux",6,2
+791,Keya Sandal,Computer Science,6.57,"CSS, Machine Learning, HTML, Git",2,1
+792,Kashvi Gera,Electrical,5.51,"Embedded C, MATLAB, PLC, Power Systems",5,3
+793,Chatresh Kapoor,Civil,9.45,"Construction Management, STAAD Pro, AutoCAD, Revit",5,1
+794,Hardik Murthy,Information Technology,6.37,"Python, Excel, SQL, Linux",6,2
+795,Gautami Dhar,Civil,7.84,"Construction Management, Revit, STAAD Pro, Surveying",4,1
+796,Nihal Chandran,Computer Science,5.66,"CSS, Java, Git, Python",0,1
+797,Elijah Bhatnagar,Civil,9.51,"Surveying, Revit, AutoCAD, Construction Management",5,0
+798,Ekapad Kannan,Electrical,9.4,"PLC, Embedded C, Python, Power Systems",0,0
+799,Zashil Keer,Electronics,7.02,"Arduino, PCB Design, C++, MATLAB",6,1
+800,Janani Sood,Electronics,6.92,"STM32, Arduino, C, C++",0,1
+801,Harini Sarkar,Information Technology,5.67,"Git, SQL, Java, Python",1,0
+802,Zashil Bala,Mechanical,9.74,"SolidWorks, Manufacturing, AutoCAD, MATLAB",3,2
+803,Yagnesh Raman,Mechanical,8.0,"MATLAB, SolidWorks, AutoCAD, Manufacturing",2,1
+804,Devansh Kumar,Mechanical,9.26,"Manufacturing, AutoCAD, MATLAB, SolidWorks",0,2
+805,Yatan Gandhi,Mechanical,6.8,"Manufacturing, SolidWorks, MATLAB, AutoCAD",4,2
+806,Bina Verma,Electrical,8.41,"PLC, Embedded C, Python, MATLAB",1,3
+807,Girik Nadkarni,Civil,7.86,"Construction Management, STAAD Pro, Revit, AutoCAD",6,3
+808,Samarth Sibal,Mechanical,5.92,"AutoCAD, MATLAB, SolidWorks, Manufacturing",0,3
+809,Advaith Jhaveri,Electronics,7.68,"C++, MATLAB, C, Arduino",6,0
+810,Oni Mahal,Electronics,9.8,"PCB Design, VLSI, C, STM32",6,1
+811,Anmol Konda,Electronics,5.87,"C, PCB Design, MATLAB, STM32",3,2
+812,Bina Swaminathan,Mechanical,7.87,"Manufacturing, AutoCAD, MATLAB, SolidWorks",4,0
+813,Girish Jhaveri,Computer Science,8.64,"Python, JavaScript, Machine Learning, SQL",5,3
+814,Sai Rai,Electrical,8.34,"Embedded C, PLC, Power Systems, MATLAB",2,1
+815,Praneel Solanki,Information Technology,8.38,"SQL, Python, Java, JavaScript",4,1
+816,Chaitaly Natarajan,Electrical,7.28,"PLC, Power Systems, Python, Embedded C",5,3
+817,Yashasvi Dar,Civil,8.55,"STAAD Pro, AutoCAD, Surveying, Construction Management",1,3
+818,Dalaja Parmar,Electrical,6.4,"Embedded C, Python, Power Systems, MATLAB",6,1
+819,Brinda Som,Computer Science,9.3,"Python, JavaScript, HTML, Git",5,3
+820,Darika Ratta,Civil,8.53,"Construction Management, STAAD Pro, AutoCAD, Revit",3,1
+821,Gabriel Ratti,Civil,9.7,"Construction Management, AutoCAD, Surveying, STAAD Pro",0,3
+822,Faras Jaggi,Civil,9.18,"Revit, STAAD Pro, Surveying, Construction Management",2,1
+823,Darika Grover,Information Technology,6.55,"Git, Excel, Python, Linux",0,2
+824,Sanya Pal,Mechanical,6.26,"SolidWorks, Manufacturing, AutoCAD, MATLAB",5,0
+825,Yatin Khanna,Electronics,5.63,"VLSI, Arduino, C, MATLAB",4,2
+826,Rudra Koshy,Electrical,9.82,"PLC, MATLAB, Embedded C, Python",6,3
+827,Meghana Sharma,Electronics,6.76,"Arduino, VLSI, MATLAB, STM32",2,1
+828,Urmi Sidhu,Civil,6.01,"STAAD Pro, Revit, Surveying, AutoCAD",6,0
+829,Ekavir Buch,Electronics,9.5,"PCB Design, Arduino, VLSI, STM32",4,2
+830,Xavier Nigam,Mechanical,7.5,"SolidWorks, Manufacturing, AutoCAD, MATLAB",5,2
+831,Ekaja Chopra,Information Technology,7.04,"Excel, Python, Git, Java",4,3
+832,Neel Parmer,Information Technology,6.3,"Python, JavaScript, Java, Git",3,1
+833,Tanmayi Bhatti,Mechanical,5.55,"MATLAB, Manufacturing, AutoCAD, SolidWorks",3,2
+834,Ekbal Talwar,Mechanical,7.86,"SolidWorks, MATLAB, Manufacturing, AutoCAD",6,1
+835,Anika Ray,Information Technology,9.72,"SQL, Excel, Git, Python",3,3
+836,Azad Shan,Civil,8.12,"Construction Management, Surveying, AutoCAD, STAAD Pro",0,3
+837,Tanmayi Krish,Electronics,8.41,"MATLAB, STM32, C, PCB Design",6,0
+838,Ikbal Morar,Electrical,7.69,"Embedded C, Python, PLC, Power Systems",3,3
+839,Frado Gola,Information Technology,7.43,"Linux, Excel, SQL, Git",6,3
+840,Kevin Palan,Computer Science,5.77,"CSS, JavaScript, Machine Learning, Git",1,2
+841,Yutika Viswanathan,Civil,7.25,"Revit, Construction Management, STAAD Pro, Surveying",0,0
+842,Eiravati Chawla,Computer Science,7.73,"CSS, JavaScript, HTML, Machine Learning",0,3
+843,Patrick Garg,Civil,6.09,"Revit, STAAD Pro, Construction Management, AutoCAD",1,1
+844,Tamanna Sarin,Electronics,6.49,"MATLAB, Arduino, STM32, PCB Design",2,1
+845,Tristan Chhabra,Mechanical,6.01,"AutoCAD, MATLAB, SolidWorks, Manufacturing",3,1
+846,Leena Manda,Computer Science,9.99,"SQL, JavaScript, Python, HTML",3,2
+847,Dipta Kota,Electrical,9.57,"PLC, Python, MATLAB, Embedded C",2,0
+848,Yashica Bakshi,Mechanical,8.11,"Manufacturing, MATLAB, SolidWorks, AutoCAD",4,2
+849,Barkha Randhawa,Information Technology,9.52,"Excel, Git, Python, Java",2,2
+850,Chasmum Wadhwa,Computer Science,9.44,"Java, JavaScript, Machine Learning, Git",3,2
+851,Libni Bajwa,Information Technology,7.71,"Python, Excel, Linux, JavaScript",0,1
+852,Umang Bhavsar,Civil,5.62,"STAAD Pro, Surveying, Revit, Construction Management",2,2
+853,Isha Singhal,Electrical,6.16,"MATLAB, Power Systems, Embedded C, Python",5,1
+854,Yashvi Vyas,Electronics,9.06,"C++, VLSI, C, STM32",6,0
+855,Hardik Kale,Information Technology,9.75,"SQL, Java, JavaScript, Git",1,0
+856,Yauvani Parikh,Electrical,7.84,"PLC, Power Systems, Embedded C, Python",4,2
+857,Chakrika Bhasin,Information Technology,7.9,"Java, Python, Linux, JavaScript",1,0
+858,Divya Sehgal,Electronics,5.62,"VLSI, Arduino, STM32, C++",2,0
+859,Anmol Boase,Civil,5.6,"Surveying, Construction Management, STAAD Pro, Revit",3,1
+860,Logan Tripathi,Computer Science,6.8,"CSS, Python, Java, HTML",2,0
+861,Orinder Mukherjee,Computer Science,8.11,"Python, Machine Learning, JavaScript, HTML",4,2
+862,Nicholas Rattan,Mechanical,7.87,"SolidWorks, AutoCAD, Manufacturing, MATLAB",6,0
+863,Dipta Bali,Information Technology,9.68,"JavaScript, Java, SQL, Git",6,2
+864,Ucchal Chokshi,Electronics,8.02,"C, VLSI, STM32, MATLAB",3,3
+865,Vasana Bajwa,Electronics,6.6,"Arduino, MATLAB, VLSI, PCB Design",5,0
+866,Om Comar,Electrical,7.65,"Power Systems, PLC, Python, MATLAB",6,3
+867,Dayita Verma,Electronics,7.39,"MATLAB, C, VLSI, C++",6,0
+868,Rachita Bora,Computer Science,7.4,"Machine Learning, Python, HTML, Git",1,1
+869,Rehaan Behl,Electronics,9.95,"Arduino, C, MATLAB, VLSI",1,1
+870,Sachi Lal,Civil,8.0,"Construction Management, Surveying, AutoCAD, STAAD Pro",1,0
+871,Ayush Mane,Civil,8.88,"STAAD Pro, Construction Management, AutoCAD, Revit",1,1
+872,Ijaya Ratti,Civil,7.37,"Construction Management, AutoCAD, Revit, STAAD Pro",4,2
+873,Aditya Raval,Civil,9.65,"AutoCAD, Revit, STAAD Pro, Surveying",1,2
+874,Indali Ramaswamy,Information Technology,7.85,"Linux, SQL, JavaScript, Excel",1,2
+875,Balveer Barman,Mechanical,6.53,"SolidWorks, Manufacturing, AutoCAD, MATLAB",4,1
+876,Ucchal Bath,Computer Science,6.64,"HTML, Java, CSS, SQL",0,1
+877,Lekha Pau,Electrical,9.15,"Embedded C, MATLAB, PLC, Python",2,0
+878,Bimala Badal,Information Technology,8.86,"Git, Linux, Python, Java",6,1
+879,Riya Kamdar,Computer Science,8.98,"CSS, SQL, Python, Machine Learning",4,0
+880,Ansh Saraf,Electrical,5.96,"Embedded C, PLC, MATLAB, Python",1,1
+881,Widisha Dey,Electronics,9.83,"C++, C, STM32, MATLAB",3,2
+882,Amruta Rana,Electrical,6.99,"PLC, Python, Power Systems, MATLAB",6,3
+883,Owen Khurana,Computer Science,6.22,"HTML, Git, Machine Learning, CSS",5,3
+884,Girish Oommen,Electronics,9.95,"Arduino, PCB Design, MATLAB, VLSI",4,2
+885,Samarth Balakrishnan,Computer Science,7.98,"HTML, Java, CSS, Machine Learning",0,0
+886,Radhika Swamy,Information Technology,9.04,"Python, SQL, Excel, Git",6,1
+887,Vrinda Divan,Mechanical,7.79,"MATLAB, AutoCAD, SolidWorks, Manufacturing",4,2
+888,Vanya Vohra,Electrical,5.55,"Python, Embedded C, PLC, MATLAB",3,1
+889,Timothy Mannan,Electrical,9.17,"Embedded C, MATLAB, Power Systems, PLC",2,1
+890,Triveni Sastry,Civil,9.92,"Surveying, STAAD Pro, Construction Management, Revit",4,3
+891,Peter Dasgupta,Mechanical,8.2,"MATLAB, AutoCAD, SolidWorks, Manufacturing",2,1
+892,Bhavani Sangha,Electrical,6.49,"Power Systems, Embedded C, Python, PLC",3,0
+893,Ishwar Sastry,Mechanical,8.26,"SolidWorks, AutoCAD, MATLAB, Manufacturing",5,2
+894,Caleb Majumdar,Information Technology,6.79,"SQL, Git, Python, Java",3,2
+895,Charles Swamy,Civil,6.39,"STAAD Pro, Revit, Construction Management, AutoCAD",0,2
+896,Abeer Barman,Electronics,8.45,"STM32, MATLAB, Arduino, VLSI",5,3
+897,Isaac Lall,Computer Science,8.46,"CSS, HTML, Python, Machine Learning",4,0
+898,Andrew Ratta,Computer Science,8.73,"Python, Java, HTML, Machine Learning",3,0
+899,Bhavika Thakkar,Electrical,9.9,"Embedded C, Power Systems, Python, PLC",2,3
+900,Mugdha Tata,Mechanical,7.7,"MATLAB, Manufacturing, SolidWorks, AutoCAD",6,3
+901,Chaaya Chandran,Electrical,6.88,"Embedded C, Python, PLC, MATLAB",5,1
+902,Zehaan Dass,Computer Science,9.12,"Java, HTML, Machine Learning, Python",2,2
+903,Yahvi Pathak,Information Technology,7.08,"Git, JavaScript, SQL, Excel",5,1
+904,Aarush Chauhan,Computer Science,9.22,"Machine Learning, CSS, Python, JavaScript",5,1
+905,Ishanvi Varkey,Mechanical,5.61,"MATLAB, AutoCAD, SolidWorks, Manufacturing",4,1
+906,Geetika Batra,Computer Science,6.39,"Java, Machine Learning, SQL, Python",4,0
+907,Yagnesh Sarma,Civil,9.64,"STAAD Pro, Surveying, Revit, Construction Management",1,1
+908,Dakshesh Borra,Electrical,5.66,"Embedded C, PLC, Power Systems, Python",1,1
+909,Vasudha Parekh,Electrical,7.05,"MATLAB, Embedded C, Python, Power Systems",1,2
+910,Luke Dasgupta,Computer Science,7.35,"SQL, HTML, Python, Java",0,2
+911,Pahal Shanker,Computer Science,8.97,"Git, SQL, Java, CSS",1,0
+912,Ekantika Rastogi,Mechanical,7.17,"SolidWorks, MATLAB, Manufacturing, AutoCAD",1,2
+913,Rachana Radhakrishnan,Computer Science,6.6,"SQL, Python, JavaScript, Machine Learning",1,2
+914,Chasmum Madan,Electronics,6.38,"C++, PCB Design, VLSI, STM32",5,3
+915,Ekantika Dave,Civil,7.15,"STAAD Pro, Construction Management, AutoCAD, Revit",2,2
+916,Arya Mand,Electrical,5.82,"Power Systems, MATLAB, Embedded C, Python",0,1
+917,Aarini Johal,Mechanical,6.84,"MATLAB, SolidWorks, Manufacturing, AutoCAD",1,3
+918,Max Trivedi,Civil,6.77,"Construction Management, AutoCAD, Revit, Surveying",5,2
+919,Onkar Kapoor,Electrical,6.72,"Python, MATLAB, PLC, Power Systems",2,1
+920,Harrison Krishna,Information Technology,7.61,"Linux, Python, SQL, Excel",2,1
+921,Kavya Badami,Electronics,9.66,"MATLAB, C, Arduino, C++",1,3
+922,Pranit Yohannan,Civil,5.65,"STAAD Pro, AutoCAD, Surveying, Construction Management",1,0
+923,Dalbir Mutti,Civil,6.67,"Construction Management, Revit, Surveying, STAAD Pro",1,3
+924,Zehaan Dhingra,Information Technology,9.23,"SQL, Java, Git, JavaScript",0,1
+925,Henry Lalla,Electrical,9.16,"Python, Power Systems, PLC, MATLAB",1,2
+926,Varsha Walia,Civil,6.73,"Revit, Construction Management, STAAD Pro, Surveying",4,3
+927,Hemal Prakash,Computer Science,9.71,"CSS, Machine Learning, JavaScript, Python",3,3
+928,Neelima Sandal,Electronics,9.88,"VLSI, C++, MATLAB, STM32",2,0
+929,Nirja Sandal,Information Technology,8.67,"JavaScript, SQL, Python, Java",3,0
+930,Amrita Kohli,Electrical,8.98,"Power Systems, MATLAB, Embedded C, Python",5,0
+931,Shivani Prashad,Civil,6.96,"Revit, STAAD Pro, Construction Management, Surveying",5,1
+932,Avni Atwal,Electrical,5.76,"Python, MATLAB, PLC, Power Systems",5,1
+933,Mitali Keer,Electrical,5.72,"Embedded C, MATLAB, PLC, Python",6,2
+934,Pallavi Sandhu,Electrical,6.38,"Python, PLC, MATLAB, Power Systems",0,0
+935,Krish Bassi,Computer Science,5.5,"Python, CSS, Git, JavaScript",6,2
+936,Darpan Bath,Mechanical,6.34,"SolidWorks, Manufacturing, AutoCAD, MATLAB",0,0
+937,Hemal D’Alia,Electrical,9.33,"PLC, Embedded C, Power Systems, MATLAB",2,3
+938,Yashica Nadkarni,Information Technology,7.74,"JavaScript, Linux, Java, Git",5,2
+939,Indali Kapoor,Electrical,7.21,"PLC, Power Systems, MATLAB, Embedded C",6,1
+940,Anirudh Ratti,Computer Science,8.7,"HTML, Machine Learning, Java, Python",6,2
+941,Balhaar Patil,Mechanical,5.63,"Manufacturing, AutoCAD, SolidWorks, MATLAB",0,3
+942,Ishwar Sethi,Computer Science,6.49,"Machine Learning, SQL, Java, Python",3,1
+943,Wridesh Mani,Computer Science,5.74,"Machine Learning, Git, CSS, HTML",4,1
+944,Kiaan Batra,Computer Science,5.58,"JavaScript, SQL, HTML, Machine Learning",3,1
+945,Anya Wagle,Computer Science,9.36,"Java, HTML, CSS, Git",5,0
+946,Jai Sandal,Civil,9.8,"AutoCAD, Revit, Construction Management, STAAD Pro",2,1
+947,Odika Upadhyay,Civil,9.73,"AutoCAD, STAAD Pro, Surveying, Revit",1,1
+948,Diya Patel,Mechanical,7.56,"AutoCAD, Manufacturing, MATLAB, SolidWorks",5,3
+949,Hardik Keer,Electronics,6.61,"C, STM32, MATLAB, VLSI",0,1
+950,Siya Chawla,Electronics,6.13,"STM32, Arduino, C, PCB Design",0,1
+951,Maanas Mannan,Computer Science,7.06,"JavaScript, Python, SQL, CSS",6,3
+952,Devansh Baral,Computer Science,9.85,"Python, Machine Learning, HTML, Git",6,2
+953,Yashoda Kota,Mechanical,7.43,"Manufacturing, AutoCAD, MATLAB, SolidWorks",5,0
+954,Advay Mitter,Computer Science,9.33,"Machine Learning, SQL, Python, JavaScript",6,0
+955,Yashica Bera,Electrical,6.47,"Power Systems, Embedded C, PLC, MATLAB",6,3
+956,David Kapadia,Mechanical,6.37,"AutoCAD, MATLAB, Manufacturing, SolidWorks",5,2
+957,Neel Gopal,Electrical,5.72,"MATLAB, Power Systems, Python, PLC",6,0
+958,Warjas Sarna,Computer Science,7.38,"Machine Learning, Java, HTML, Python",5,2
+959,Aditya Dani,Information Technology,8.39,"JavaScript, Python, Excel, Java",5,0
+960,Peter Nagi,Information Technology,9.61,"Python, Linux, Java, SQL",2,0
+961,Udant Tripathi,Information Technology,9.39,"SQL, Python, Git, JavaScript",3,1
+962,Irya Manda,Civil,8.4,"Revit, Construction Management, Surveying, STAAD Pro",0,1
+963,Thomas Wali,Information Technology,7.63,"JavaScript, Linux, Git, SQL",2,3
+964,Ekbal Nazareth,Electrical,5.55,"MATLAB, Embedded C, Python, Power Systems",1,1
+965,Unnati Soman,Civil,7.58,"AutoCAD, Construction Management, Surveying, STAAD Pro",5,3
+966,Guneet Purohit,Electrical,9.03,"MATLAB, Embedded C, Python, PLC",3,1
+967,Wazir Vaidya,Civil,7.05,"Revit, STAAD Pro, Construction Management, Surveying",4,3
+968,Kai Shetty,Electrical,6.67,"Embedded C, Power Systems, MATLAB, Python",5,3
+969,Chasmum Panchal,Electrical,7.84,"PLC, Python, Embedded C, MATLAB",3,0
+970,Adya Golla,Electrical,8.38,"MATLAB, Python, Power Systems, Embedded C",5,3
+971,Irya Chaudry,Computer Science,7.56,"Python, SQL, HTML, CSS",5,0
+972,Umang Toor,Computer Science,8.3,"Machine Learning, SQL, CSS, JavaScript",1,1
+973,Vivaan Sehgal,Electronics,9.93,"STM32, C++, PCB Design, C",0,1
+974,Ethan Soman,Electrical,8.69,"Power Systems, Python, Embedded C, PLC",5,1
+975,Widisha Sidhu,Electronics,8.2,"MATLAB, STM32, C, Arduino",1,2
+976,Aadhya Sidhu,Mechanical,9.48,"Manufacturing, SolidWorks, AutoCAD, MATLAB",1,2
+977,Lopa Naik,Computer Science,8.81,"Python, Java, Git, CSS",2,3
+978,Hardik Kohli,Civil,6.02,"AutoCAD, Construction Management, Surveying, Revit",4,2
+979,Harish Garde,Electrical,9.66,"Python, PLC, Embedded C, MATLAB",5,0
+980,Shivani Parikh,Electronics,9.88,"C, MATLAB, Arduino, VLSI",5,3
+981,Jhalak Chowdhury,Electronics,9.9,"PCB Design, C, VLSI, C++",0,2
+982,Qushi Sunder,Civil,9.97,"AutoCAD, Construction Management, STAAD Pro, Revit",1,2
+983,Lekha Doshi,Electronics,8.96,"Arduino, MATLAB, C, STM32",2,0
+984,Sanya Issac,Computer Science,8.04,"Python, Java, Machine Learning, CSS",1,2
+985,Eshana Bora,Electronics,6.89,"STM32, MATLAB, C, VLSI",5,0
+986,Vansha Joshi,Mechanical,7.92,"MATLAB, Manufacturing, AutoCAD, SolidWorks",5,0
+987,Gauri Salvi,Computer Science,5.95,"Python, Machine Learning, JavaScript, HTML",1,0
+988,Kavya Muni,Electrical,9.96,"PLC, Python, MATLAB, Embedded C",5,0
+989,Adweta Ganesh,Computer Science,6.66,"HTML, SQL, Machine Learning, JavaScript",4,3
+990,Harinakshi Tak,Mechanical,9.83,"Manufacturing, MATLAB, AutoCAD, SolidWorks",6,0
+991,Pranit Kara,Mechanical,7.6,"SolidWorks, MATLAB, Manufacturing, AutoCAD",5,0
+992,Yachana Comar,Information Technology,9.76,"Git, Java, Python, SQL",2,2
+993,Vaishnavi Narain,Information Technology,6.93,"Java, JavaScript, Python, SQL",6,1
+994,Eta Dani,Electrical,5.61,"Power Systems, Embedded C, Python, PLC",2,2
+995,Aashi Bhasin,Electrical,8.59,"Power Systems, MATLAB, Embedded C, PLC",1,3
+996,Manthan Chakraborty,Mechanical,5.87,"SolidWorks, MATLAB, Manufacturing, AutoCAD",3,1
+997,Bachittar Banik,Electrical,8.49,"Python, PLC, MATLAB, Embedded C",3,2
+998,Nilima Jain,Electrical,6.04,"MATLAB, PLC, Power Systems, Embedded C",5,1
+999,Qasim Lalla,Computer Science,9.2,"CSS, Java, Python, Machine Learning",4,3
+1000,Girik De,Computer Science,8.55,"HTML, Python, CSS, Machine Learning",5,0
