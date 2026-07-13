@@ -92,13 +92,43 @@ streamlit run streamlit_app.py
 
 ## 📊 Modules
 
-- Dashboard
-- Student Management
-- Job Management
-- Resume Upload
-- Job Description Upload
-- AI Candidate Ranking
-- Recruitment Reports
+---
+
+# 📸 Application Screenshots
+
+## 🏠 Dashboard
+
+![Dashboard](assets/dashboard.png)
+
+---
+
+## 👨‍🎓 Student Data
+
+![Dashboard](assets/students.png)
+
+---
+
+## 🤖 AI Candidate Ranking
+
+![AI Candidate Ranking](assets/candidate.png)
+
+---
+
+## 📊 Recruitment Reports
+
+![Reports](assets/reports.png)
+
+---
+
+## 📄 Resume Upload
+
+![Resume Upload](assets/Resume.png)
+
+---
+
+## 💼 Job Management
+
+![Jobs](assets/jobs.png)
 
 ---
 
