@@ -1,4 +1,10 @@
 # 🤖 AI Recruitment System
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-WebApp-red)
+![MySQL](https://img.shields.io/badge/MySQL-Database-blue)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
+![NLP](https://img.shields.io/badge/NLP-Resume%20Matching-orange)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 An end-to-end AI-powered Recruitment System developed using Python, Streamlit, MySQL, Machine Learning, and Natural Language Processing (NLP). The system automates resume screening, candidate ranking, and recruitment analytics to assist recruiters in making faster and smarter hiring decisions.
 
